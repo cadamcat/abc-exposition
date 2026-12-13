@@ -1,0 +1,68 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{titling}
+\setlength{\droptitle}{-25pt}
+\pretitle{\begin{center}\LARGE}
+\posttitle{\par\end{center}\vskip 0.15em}
+\preauthor{\begin{center}}
+\postauthor{\par\end{center}}
+\predate{\begin{center}\small}
+\postdate{\par\end{center}}
+\usepackage{placeins}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[
+  BoldFont=LibertinusSerif-Bold.otf,
+  ItalicFont=LibertinusSerif-Italic.otf,
+  BoldItalicFont=LibertinusSerif-BoldItalic.otf]
+\setmonofont{DejaVuSansMono.ttf}[Scale=0.87]
+\usepackage{amsmath,amssymb}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx,array}
+\usepackage{fvextra}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[hyphens]{url}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,
+  citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\hypersetup{
+  pdftitle={The abc conjecture in OpenAI's manuscript and Lean source},
+  pdfauthor={Yao Xu}}
+\urlstyle{tt}
+\setlength{\emergencystretch}{2em}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\tow}{\operatorname{tow}}
+\newcommand{\Classical}{\textit{Classical.}\enspace}
+\newcommand{\LeanProof}{\textit{Proved in the Lean source.}\enspace}
+\newcommand{\Manuscript}{\textit{Manuscript claim.}\enspace}
+\newcommand{\Reading}{\textit{Interpretation.}\enspace}
+\newcommand{\sourcepath}[1]{{\footnotesize\nolinkurl{#1}}}
+\newcommand{\abcsrc}[2]{\cite[{#1}]{openai-abc}, #2}
+\newcommand{\adelicsrc}[2]{\cite[{#1}]{openai-adelic}, #2}
+\newcommand{\vojtasrc}[2]{\cite[{#1}]{openai-vojta}, #2}
+\newcommand{\leanfile}[1]{\sourcepath{lean/OAI/NumberTheory/ABC/#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\DefineVerbatimEnvironment{Command}{Verbatim}{fontsize=\small,frame=single,samepage=true}
+\newcommand{\leansig}[1]{\VerbatimInput[fontsize=\footnotesize,frame=single,breaklines=true,samepage=true]{generated/#1.lean}}
+
+\title{The \texorpdfstring{$abc$}{abc} conjecture in OpenAI's manuscript and Lean source}
+\author{Yao Xu}
+\date{Version 1.0, 13 December 2026}
+
+\begin{document}
+\maketitle
+\input{sections/opening}
+\input{sections/statements}
+\input{sections/overview}
+\input{sections/ingredients}
+\input{sections/effective}
+\input{sections/lean-status}
+
+\bibliographystyle{plain}
+\begingroup
+\raggedright
+\bibliography{refs}
+\endgroup
+
+\medskip
+\noindent\textit{Prepared with the assistance of AI.}
+\end{document}

@@ -1,0 +1,26 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small]
+\coordinate (A) at (0,0);
+\coordinate (L) at (1.45,0.95);
+\coordinate (M) at (3.15,0.95);
+\coordinate (T) at (6.2,0);
+\draw[blue!50!black,thick] (A) -- (L) -- (M) -- (T);
+\draw[blue!50!black,thick, densely dashed] (A) -- (T)
+  node[midway,below=3pt] {common test index};
+\draw[black!55,densely dotted] (A) -- (M);
+\foreach \point in {A,L,M,T}{\fill[blue!65!black] (\point) circle (2pt);}
+\node[left=4pt] at (A) {$A$};
+\node[anchor=south east,inner sep=3pt] at (L) {$L$ (transport columns)};
+\node[anchor=south west,inner sep=3pt] at (M) {$M$ (transport rows, probe columns, tag)};
+\node[right=4pt] at (T) {$T$ (probe rows)};
+\end{tikzpicture}
+\caption{\textit{Interpretation.} The placement in the distinguished-position
+test, drawn schematically. The test label first spans the segment $AT$.
+A surviving label shared at all four points contributes the half-perimeter
+of the hull per unit of $\log m$. The dotted chord shows the
+distance subtracted in the detour cost for copying the surviving label
+from $A,M$ to $L$.
+\abcsrc{\S\S11.1--11.2, 12.2}{pp.~50--51, 57}.}
+\label{fig:placement}
+\end{figure}

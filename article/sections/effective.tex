@@ -1,0 +1,138 @@
+\section{Effectivity and the least multiplier}\label{sec:effective}
+
+\subsection{Specializing the truncated height inequality}
+
+\Manuscript Theorem~A of the Vojta companion concerns a smooth proper
+integral variety $X$ over a number field, a reduced normal crossings
+boundary $D$, and a big line bundle $A$. With a fixed degree bound,
+specified heights and contact model, and a positive rational tolerance
+$\tau$, it claims an algorithm computing a proper closed $Z$ containing
+$D$ and a positive integer $C$ such that outside $Z$,
+\[
+  h_{K_X+D}(x)\le d(F)+N_S^{(1)}(D,x)+\tau h_A(x)+C,
+  \qquad F=K(x).
+\]
+The discriminant term $d(F)=\log|\mathrm{Disc}(F)|/[F:\mathbb Q]$ has
+coefficient one. The truncated count $N_S^{(1)}$ counts each prime of
+contact once outside the excluded places. The companion describes
+enumerating proposals $(Z,C)$ and searching for a proof in a recursive
+theory. It restricts Replacement syntactically and adds the statement
+of the arithmetic obstruction established in Sections~3--5 of the
+companion. Completeness and compactness turn failure of the search into
+a point of nonstandard large height violating every standard proposal.
+The obstruction with congruence helpers rules out that witness.
+The companion uses reflection to transfer a successful proof of a
+candidate to validity of the corresponding inequality.
+\vojtasrc{\S1, Theorem~A, \S2}{pp.~1--2, 9--11}.
+
+\Manuscript On $\mathbb P^1$ with boundary $\{0,1,\infty\}$ the
+logarithmic canonical bundle has degree one. Both heights can be
+taken to be the logarithmic projective height. For the rational point
+$[a:c]$ arising from a primitive positive sum, both are $\log c$ and
+$d(\mathbb Q)=0$. Reduction to the three boundary points corresponds
+to primes dividing $a,b,c$, respectively, so the count is
+$\log\rad(abc)$. With degree bound one and
+$\tau=\varepsilon/(1+\varepsilon)$ for rational $\varepsilon>0$, the
+inequality outside $Z$ gives
+$c\le \exp((1+\varepsilon)C)\rad(abc)^{1+\varepsilon}$.
+The rational exceptions occur among the zeros of a computable integral
+polynomial. In the $abc$ manuscript's specialization, the rational
+root theorem bounds their denominators $c$ by the absolute leading
+coefficient for a nonconstant polynomial. Combining these bounds
+gives a computable multiplier. Corollary~1.1 of the companion gives
+its own height bound for affine exceptional roots using the
+coefficient sum.
+\abcsrc{\S13.2}{p.~59}.
+\vojtasrc{Corollary~1.1}{p.~3}.
+
+\Reading This specialization explains how general effective Vojta
+yields a computable multiplier. The explicit numerical threshold
+used in the optimal search comes from Appendix~A, where the companion
+replaces the general proof search by finite estimates for a single
+triple.
+\vojtasrc{\S1.2, Appendix~A}{pp.~3, 96}.
+
+\subsection{An explicit obstruction at a prescribed triple}
+
+\Manuscript Appendix~A assumes a triple above the proposed threshold
+and violating the coefficient-one bound, so $R<(1-1/N)H$ with
+$N=1+\lceil1/\varepsilon\rceil$. It groups the prime powers in
+$a,b,c$ and uses the Witt dimension estimate of Lemma~3.2 in the
+three directions. The deficit in $R$ pays for the multiplicity
+losses from grouping and truncation. To obtain nonvanishing at the
+prescribed triple the companion rescales $(a,b)$ by an integer chosen
+to avoid all small polynomial relations of a fixed degree. A nonzero
+small homogeneous polynomial cannot vanish on that whole line because
+the rational root theorem would bound $\max(a,b)$ too strongly.
+Each polynomial can therefore exclude only finitely many scalars, and
+the explicit bounds leave an allowable scalar. This supplies the
+nonvanishing input to the auxiliary construction.
+\vojtasrc{Theorem~A.1 and its proof}{pp.~96--98}.
+
+\Manuscript One probe has small entries at infinity and the other
+has a large common divisor. At each auxiliary prime $\ell$ a small
+integral block approximates their difference modulo a high power of
+$\ell$. The helper digit labels are congruent to the target label
+modulo $\ell^s$, and the rational transports preserve the required
+congruences. These simulation primes have a different role from the
+arbitrarily large residue primes $p$ that supply the Witt jet
+certificates after the integer data are fixed. The resulting data
+meet the hypotheses of the companion's one-target obstruction.
+\abcsrc{\S13.2}{p.~59}.
+\vojtasrc{\S3.1, Theorem~3.1, Proposition~4.1, Appendix~A}{pp.~16--17, 19--20, 99--100}.
+
+\Manuscript Stack the helper blocks at $M$ into $U$, and adjoin the
+target difference to obtain $U'$. At each simulation prime a map at $M$
+makes a restriction $V_v$ of $U$ in the format of $U'$ with
+$F_v(U'-V_v)\le e^{-a}$ for a common $a>0$. Lemma~5.1 compares the total
+precision $a\sum_{v\in\Sigma}n_v$ at the simulation places $\Sigma$
+with the positive logarithmic height cost
+$\sum_v n_v\log^+ F_v(U')$. When the ratio of cost to precision is
+small, the increase $\mathcal H(U')-\mathcal H(U)$ is small too.
+The numerical bounds in (5.8) make it less than $1/m_*$ at this
+prescribed target. This replaces the averaging over a list of genuine
+bad triples. The distinguished-position test can then be applied to
+the helper stack and the target. Appendix~A gives the explicit
+threshold in \eqref{eq:theorem-a}.
+\vojtasrc{Lemma~5.1, \S5.2, (5.8), Appendix~A}{pp.~27--29, 96, 100}.
+\abcsrc{\S13.2}{p.~59}.
+
+\subsection{An exact finite search}
+
+\Manuscript For the weak inequality define the ratio
+$\rho_\varepsilon(a,b,c)=c/\rad(abc)^{1+\varepsilon}$.
+The triple $(1,1,2)$ has ratio $2^{-\varepsilon}$. To force all large
+heights below this benchmark, apply Theorem~A at $\varepsilon/2$.
+The manuscript takes
+\[
+ B_\varepsilon=\max\left\{
+   \tow_6\bigl(10^{15}(1+\lceil 2/\varepsilon\rceil)\bigr),
+   2^{\lceil 2+\varepsilon\rceil}
+ \right\}.
+\]
+If $c>B_\varepsilon$, the first term of the cutoff gives
+$\rad(abc)\ge c^{1/(1+\varepsilon/2)}$. The second then gives
+\[
+ \rho_\varepsilon(a,b,c)\le c^{-\varepsilon/(2+\varepsilon)}
+ < (2^{2+\varepsilon})^{-\varepsilon/(2+\varepsilon)}
+ =2^{-\varepsilon}.
+\]
+Thus the global maximum occurs among the triples with
+$2\le c\le B_\varepsilon$. For $\varepsilon=u/v>0$ with positive
+integers $u,v$, compute $B_\varepsilon$ using integers, enumerate
+$1\le a<c$ with $\gcd(a,c)=1$, and put $b=c-a$. Compare the
+positive rational numbers
+\[
+  \rho_\varepsilon(a,b,c)^v
+  =\frac{c^v}{\rad(abc)^{u+v}}
+\]
+by cross multiplication after factoring. The positive $v$th root of the
+largest rational number gives the exact optimum. The cutoff makes this
+a termination proof for an exhaustive search, with a bound far beyond a
+practical computation.
+\abcsrc{\S13.2, proof of Theorem~A}{p.~60}.
+
+\Reading If the maximum is attained as in this search, it is the
+infimum of valid multipliers in the strict MathDB inequality.
+Every larger number works, and equality at a maximizing triple
+excludes the infimum itself.

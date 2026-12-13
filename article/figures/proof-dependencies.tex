@@ -1,0 +1,42 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=black!48,rounded corners=2pt,align=center,
+    inner xsep=4pt,inner ysep=5pt,font=\small,text width=.255\linewidth,
+    minimum height=12mm},
+  shared/.style={box,fill=blue!5,draw=blue!45!black},
+  arrow/.style={-{Latex[length=2mm]},thick,draw=black!70},
+  input/.style={arrow,draw=blue!55!black,densely dashed},
+  node distance=5mm and 6mm
+]
+\node[box] (list) {Separated triples with a radical deficit};
+\node[box,below=of list] (probes) {Probe savings and jet certificates (\S\S3--4)};
+\node[shared,right=of probes] (witt) {Witt monomial count (Lemma 3.2)};
+\node[box,right=of witt] (oneprobe) {Target probes and jet certificates ([35], App. A)};
+\node[box,above=of oneprobe] (target) {One triple with a large radical deficit};
+\node[box,below=of probes] (obstruction) {Finite obstruction for separated triples};
+\node[shared,right=of obstruction] (tensor) {Polarization, transport and tensor comparison};
+\node[box,right=of tensor] (compare) {One-target obstruction with auxiliary blocks};
+\node[box,below=of obstruction] (count) {Classical $abc$ and the count in Theorem D};
+\node[box,below=of compare] (threshold) {Height cutoff (Theorem A)};
+\node[box,below=of threshold] (optimum) {Finite search for the optimum (\S13.2)};
+\draw[arrow] (list) -- (probes);
+\draw[arrow] (probes) -- (obstruction);
+\draw[arrow] (obstruction) -- (count);
+\draw[arrow] (target) -- (oneprobe);
+\draw[arrow] (oneprobe) -- (compare);
+\draw[arrow] (compare) -- (threshold);
+\draw[arrow] (threshold) -- (optimum);
+\draw[input] (witt) -- (probes);
+\draw[input] (witt) -- (oneprobe);
+\draw[input] (tensor) -- (obstruction);
+\draw[input] (tensor) -- (compare);
+\end{tikzpicture}
+\caption{\textit{Interpretation.} The two routes share the estimates shown in
+blue. The direct route uses separated triples to choose the target.
+The effective route uses congruences to supply auxiliary blocks at a
+prescribed target.
+\abcsrc{\S\S1, 13.2}{pp.~1, 59}.
+\vojtasrc{\S\S3--5, Appendix~A}{pp.~16, 27--28, 97}.}
+\label{fig:proof-dependencies}
+\end{figure}

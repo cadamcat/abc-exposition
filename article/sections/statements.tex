@@ -1,0 +1,130 @@
+\section{Three statements of the problem}\label{sec:statements}
+
+\subsection{MathDB and the manuscript}
+
+\Reading MathDB problem \#316096 asks for the following assertion. For every
+real $\varepsilon>0$ there is $K_\varepsilon>0$ such that
+\begin{equation}\label{eq:mathdb}
+  c<K_\varepsilon\,\rad(abc)^{1+\varepsilon}
+  \quad\text{for all }a,b,c\in\mathbb Z_{>0}
+  \text{ with }a+b=c\text{ and }\gcd(a,b)=1.
+\end{equation}
+Here $\rad(n)=\prod_{p\mid n}p$ over distinct primes, with $\rad(1)=1$.
+MathDB also gives the equivalent formulation that for every
+$\varepsilon>0$ only finitely many of these triples have
+$\rad(abc)^{1+\varepsilon}<c$. The multiplier may be ineffective.
+\cite[problem statement]{mathdb}
+
+\Manuscript Theorem A assumes the same primitive positive sums and all real
+$\varepsilon>0$. With $N=1+\lceil 1/\varepsilon\rceil$,
+$\tow_0(t)=t$, and $\tow_{j+1}(t)=2^{\tow_j(t)}$, its bound is
+\begin{equation}\label{eq:theorem-a}
+  c\le\max\bigl\{\tow_6(10^{15}N),\ \rad(abc)^{1+\varepsilon}\bigr\}.
+\end{equation}
+It gives a multiplier $\tow_6(10^{15}N)$ for the weak inequality and
+asserts that the least multiplier for the weak inequality is computable for
+positive rational $\varepsilon$. Section~\ref{sec:effective} describes the
+computation. \abcsrc{Theorem~A, (1.1)}{p.~1}
+
+\Reading The maximum in \eqref{eq:theorem-a} gives a height cutoff as well
+as a uniform multiplier. Above the cutoff the coefficient of
+$\rad(abc)^{1+\varepsilon}$ is one. Since $\rad(abc)\ge 1$ and the cutoff
+is at least one, their product dominates their maximum. Increasing that
+multiplier, for instance by one, gives MathDB's strict inequality.
+
+\subsection{The three Lean signatures}
+
+\Reading At commit \texttt{0a7d702b}, the three signatures in the
+challenge and solution match. The quotations below come from the
+challenge \sourcepath{lean/ComparatorChallenges/ClassicalABC.lean}.
+All three are in namespace \nolinkurl{OAI.NumberTheory.ABC}.
+The line references point to the solution declarations in \leanfile{Main.lean}.
+\cite{openai-lean}
+
+\noindent Finiteness of exceptions. \leanfile{Main.lean:63-87}.
+\leansig{abc}
+\noindent Uniform multiplier. \leanfile{Main.lean:46-57}.
+\leansig{uniform}
+\noindent Finiteness above a quality threshold. \leanfile{Main.lean:93-107}.
+\leansig{quality}
+
+\Reading The radical multiplies the members of \texttt{n.primeFactors}.
+Quality divides $\log c$ by $\log\rad(abc)$ over the reals. The
+radical is cast to a real before raising it to $1+\varepsilon$.
+These defining lines match those in the solution.
+\sourcepath{lean/ComparatorChallenges/ClassicalABC.lean:35,40},
+\leanfile{Basic.lean:10-12}, \leanfile{Main.lean:37-40}.
+The comparison is textual. The challenge configuration lists no
+standalone definition checks.
+\sourcepath{lean/ComparatorChallenges/ClassicalABC.json:9}.
+
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}Y@{}}
+\toprule
+Source and form & Match to MathDB & Hypotheses and conclusion \\
+\midrule
+Manuscript \S4.1 & Equivalent classical conclusion & Same increments
+and triples, with the summands ordered in the proof. The direct argument absorbs finitely many exceptional ratios into
+an unspecified multiplier. \\
+Manuscript Theorem A & Stronger assertion & Same triples and increments.
+Explicit cutoff, with the maximum bound \eqref{eq:theorem-a}. Computes the
+least weak multiplier for positive rational increments. \\
+Lean \texttt{abc} & Equivalent finiteness form & Same strict exception
+test. Coprimality is on the set of entries. \\
+Lean uniform variant & Equivalent bound &
+Same strict inequality. Coprimality is on the set of entries, and
+$K>0$ is implicit in the inequality. \\
+Lean quality variant & Equivalent via logarithms &
+Coprimality is on the set of entries. Finiteness of $q>1+\varepsilon$ in
+place of $\rad(abc)^{1+\varepsilon}<c$. \\
+Lean \texttt{EffectiveABC} & Stronger assertion with different cutoff &
+Same primitive positive sums. The bound is multiplicative, with a separate
+strict comparison beyond the cutoff and a finite search at rational
+increments. \\
+\bottomrule
+\end{tabularx}
+\caption{\textit{Interpretation.} Correspondence with the two forms in
+MathDB \#316096. The classical Lean rows require positivity of every
+entry explicitly. The effective version obtains positivity of $c$ from
+the sum relation.}
+\label{tab:correspondence}
+\end{table}
+
+\Reading The two effective statements have different quantitative
+forms. For increment $\delta>0$, the Lean effective source defines
+$C_\delta=3^{\texttt{heightThreshold}(\eta)}$ with
+$\eta=\delta/(1+2\delta)$. The intermediate logarithmic radical bound
+uses $0<\eta<1/2$. The conclusion is $c\le C_\delta
+\rad(abc)^{1+\delta}$ for all admissible triples and a separate
+strict ratio bound $\rho_\delta(a,b,c)<2^{-\delta}$ for
+$c\ge C_\delta$. Its search uses $c<C_\delta$. The paper instead
+gives the maximum in \eqref{eq:theorem-a} and searches the inclusive
+range $2\le c\le B_\varepsilon$ of Section~\ref{sec:effective}.
+\leanfile{Effective/Statement.lean:28-65},
+\leanfile{Effective/Main.lean:24-34,55-71}.
+\abcsrc{Theorem~A, \S13.2}{pp.~1, 60}.
+
+\Reading Coprimality on a set only tests distinct elements. In a positive
+sum $a+b=c$, $a<c$ and $b<c$, so the set hypothesis gives
+$\gcd(a,c)=1$ and hence $\gcd(a,b)=1$, including the case $a=b$.
+Conversely $\gcd(a,b)=1$ implies pairwise coprimality by the sum relation.
+This allows $(1,1,2)$, where the radical is $2$. Applying the uniform
+inequality to that triple forces $K>0$. Every admissible triple has
+$c\ge 2$ and $\rad(abc)\ge 2$, so taking logarithms and dividing by the
+positive log radical makes the two strict exception tests identical.
+The solution source recovers coprimality using $a$ and $c$ and takes
+logarithms for the quality implication.
+\leanfile{Main.lean:51-57}, \leanfile{Main.lean:96-107}.
+
+\Reading Finiteness gives \eqref{eq:mathdb} by choosing $K_\varepsilon$
+strictly above both one and the finitely many exceptional ratios.
+For the converse, use \eqref{eq:mathdb} at $\varepsilon/2$, with multiplier
+$K$. Writing $r=\rad(abc)$, a strict exception at $\varepsilon$ then has
+$r^{1+\varepsilon}<c<Kr^{1+\varepsilon/2}$, so
+$r<K^{2/\varepsilon}$. The bound at $\varepsilon/2$ bounds $c$ as well.
+Only finitely many pairs $(a,b)$ can sum to a bounded $c$. The body of
+\texttt{abc} uses this smaller-increment argument.
+\leanfile{Main.lean:66-87}.
