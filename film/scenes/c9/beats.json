@@ -1,0 +1,733 @@
+{
+ "chapter": "c9",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c9.wav",
+ "duration": 59.98,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.93,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  },
+  {
+   "at": 52.99,
+   "seconds": 6.99,
+   "where": "after c9b5",
+   "reason": [
+    "tail+7.6: closing lines held 1 s, picture leaves in 0.8 s, end card shown 5.8 s under the music"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c9b1",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 12.43,
+   "holdEnd": 12.77,
+   "text": "In the pinned Lean source, the three statements have proof bodies. The multiplier form applies a rational reduction to a finite obstruction; the other two forms follow from it.",
+   "words": [
+    {
+     "word": "In",
+     "start": 2.25,
+     "end": 2.32
+    },
+    {
+     "word": "the",
+     "start": 2.32,
+     "end": 2.4
+    },
+    {
+     "word": "pinned",
+     "start": 2.4,
+     "end": 2.64
+    },
+    {
+     "word": "Lean",
+     "start": 2.64,
+     "end": 2.94
+    },
+    {
+     "word": "source,",
+     "start": 2.94,
+     "end": 3.22
+    },
+    {
+     "word": "the",
+     "start": 3.52,
+     "end": 3.76
+    },
+    {
+     "word": "three",
+     "start": 3.76,
+     "end": 3.94
+    },
+    {
+     "word": "statements",
+     "start": 3.94,
+     "end": 4.24
+    },
+    {
+     "word": "have",
+     "start": 4.24,
+     "end": 4.52
+    },
+    {
+     "word": "proof",
+     "start": 4.52,
+     "end": 4.76
+    },
+    {
+     "word": "bodies.",
+     "start": 4.76,
+     "end": 5.16
+    },
+    {
+     "word": "The",
+     "start": 6.28,
+     "end": 6.54
+    },
+    {
+     "word": "multiplier",
+     "start": 6.54,
+     "end": 6.76
+    },
+    {
+     "word": "form",
+     "start": 6.76,
+     "end": 7.14
+    },
+    {
+     "word": "applies",
+     "start": 7.14,
+     "end": 7.5
+    },
+    {
+     "word": "a",
+     "start": 7.5,
+     "end": 7.68
+    },
+    {
+     "word": "rational",
+     "start": 7.68,
+     "end": 8.06
+    },
+    {
+     "word": "reduction",
+     "start": 8.06,
+     "end": 8.34
+    },
+    {
+     "word": "to",
+     "start": 8.34,
+     "end": 8.72
+    },
+    {
+     "word": "a",
+     "start": 8.72,
+     "end": 8.82
+    },
+    {
+     "word": "finite",
+     "start": 8.82,
+     "end": 9.1
+    },
+    {
+     "word": "obstruction;",
+     "start": 9.1,
+     "end": 9.48
+    },
+    {
+     "word": "the",
+     "start": 10.62,
+     "end": 10.88
+    },
+    {
+     "word": "other",
+     "start": 10.88,
+     "end": 11.06
+    },
+    {
+     "word": "two",
+     "start": 11.06,
+     "end": 11.22
+    },
+    {
+     "word": "forms",
+     "start": 11.22,
+     "end": 11.52
+    },
+    {
+     "word": "follow",
+     "start": 11.52,
+     "end": 11.86
+    },
+    {
+     "word": "from",
+     "start": 11.86,
+     "end": 12.08
+    },
+    {
+     "word": "it.",
+     "start": 12.08,
+     "end": 12.43
+    }
+   ]
+  },
+  {
+   "id": "c9b2",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 12.77,
+   "end": 21.95,
+   "holdEnd": 22.76,
+   "text": "Comparator is the acceptance check. It compares the solution with a challenge file of statement templates under the same theorem names, and permits only three axioms.",
+   "words": [
+    {
+     "word": "Comparator",
+     "start": 13.11,
+     "end": 13.62
+    },
+    {
+     "word": "is",
+     "start": 13.62,
+     "end": 14.04
+    },
+    {
+     "word": "the",
+     "start": 14.04,
+     "end": 14.2
+    },
+    {
+     "word": "acceptance",
+     "start": 14.2,
+     "end": 14.52
+    },
+    {
+     "word": "check.",
+     "start": 14.52,
+     "end": 15.02
+    },
+    {
+     "word": "It",
+     "start": 15.94,
+     "end": 16.1
+    },
+    {
+     "word": "compares",
+     "start": 16.1,
+     "end": 16.44
+    },
+    {
+     "word": "the",
+     "start": 16.44,
+     "end": 16.58
+    },
+    {
+     "word": "solution",
+     "start": 16.58,
+     "end": 16.86
+    },
+    {
+     "word": "with",
+     "start": 16.86,
+     "end": 17.36
+    },
+    {
+     "word": "a",
+     "start": 17.36,
+     "end": 17.44
+    },
+    {
+     "word": "challenge",
+     "start": 17.44,
+     "end": 17.74
+    },
+    {
+     "word": "file",
+     "start": 17.74,
+     "end": 18.04
+    },
+    {
+     "word": "of",
+     "start": 18.04,
+     "end": 18.22
+    },
+    {
+     "word": "statement",
+     "start": 18.22,
+     "end": 18.44
+    },
+    {
+     "word": "templates",
+     "start": 18.44,
+     "end": 18.88
+    },
+    {
+     "word": "under",
+     "start": 18.88,
+     "end": 19.22
+    },
+    {
+     "word": "the",
+     "start": 19.22,
+     "end": 19.36
+    },
+    {
+     "word": "same",
+     "start": 19.36,
+     "end": 19.56
+    },
+    {
+     "word": "theorem",
+     "start": 19.56,
+     "end": 19.84
+    },
+    {
+     "word": "names,",
+     "start": 19.84,
+     "end": 20.12
+    },
+    {
+     "word": "and",
+     "start": 20.12,
+     "end": 20.4
+    },
+    {
+     "word": "permits",
+     "start": 20.4,
+     "end": 20.68
+    },
+    {
+     "word": "only",
+     "start": 20.68,
+     "end": 20.9
+    },
+    {
+     "word": "three",
+     "start": 20.9,
+     "end": 21.18
+    },
+    {
+     "word": "axioms.",
+     "start": 21.18,
+     "end": 21.95
+    }
+   ]
+  },
+  {
+   "id": "c9b3",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 22.76,
+   "end": 33.66,
+   "holdEnd": 34.035,
+   "text": "We read the statements and proof bodies; we have not yet rebuilt the development or run Comparator. Independent refereeing of the manuscripts remains pending.",
+   "words": [
+    {
+     "word": "We",
+     "start": 23.26,
+     "end": 23.31
+    },
+    {
+     "word": "read",
+     "start": 23.29,
+     "end": 23.51
+    },
+    {
+     "word": "the",
+     "start": 23.51,
+     "end": 23.65
+    },
+    {
+     "word": "statements",
+     "start": 23.65,
+     "end": 23.93
+    },
+    {
+     "word": "and",
+     "start": 23.93,
+     "end": 24.33
+    },
+    {
+     "word": "proof",
+     "start": 24.33,
+     "end": 24.67
+    },
+    {
+     "word": "bodies;",
+     "start": 24.67,
+     "end": 25.07
+    },
+    {
+     "word": "we",
+     "start": 26.03,
+     "end": 26.33
+    },
+    {
+     "word": "have",
+     "start": 26.33,
+     "end": 26.49
+    },
+    {
+     "word": "not",
+     "start": 26.49,
+     "end": 26.71
+    },
+    {
+     "word": "yet",
+     "start": 26.71,
+     "end": 27.01
+    },
+    {
+     "word": "rebuilt",
+     "start": 27.01,
+     "end": 27.39
+    },
+    {
+     "word": "the",
+     "start": 27.39,
+     "end": 27.71
+    },
+    {
+     "word": "development",
+     "start": 27.71,
+     "end": 28.05
+    },
+    {
+     "word": "or",
+     "start": 28.05,
+     "end": 28.53
+    },
+    {
+     "word": "run",
+     "start": 28.53,
+     "end": 28.81
+    },
+    {
+     "word": "Comparator.",
+     "start": 28.81,
+     "end": 29.41
+    },
+    {
+     "word": "Independent",
+     "start": 30.17,
+     "end": 30.79
+    },
+    {
+     "word": "refereeing",
+     "start": 30.79,
+     "end": 31.47
+    },
+    {
+     "word": "of",
+     "start": 31.47,
+     "end": 31.65
+    },
+    {
+     "word": "the",
+     "start": 31.65,
+     "end": 31.81
+    },
+    {
+     "word": "manuscripts",
+     "start": 31.81,
+     "end": 32.21
+    },
+    {
+     "word": "remains",
+     "start": 32.21,
+     "end": 32.79
+    },
+    {
+     "word": "pending.",
+     "start": 32.79,
+     "end": 33.66
+    }
+   ]
+  },
+  {
+   "id": "c9b4",
+   "status": "lean",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 34.035,
+   "end": 42.78,
+   "holdEnd": 43.125,
+   "text": "The effective statements have their own configuration. Their least-multiplier results take a logarithmic bound as a hypothesis, and the effective solution supplies it.",
+   "words": [
+    {
+     "word": "The",
+     "start": 34.41,
+     "end": 34.46
+    },
+    {
+     "word": "effective",
+     "start": 34.45,
+     "end": 34.69
+    },
+    {
+     "word": "statements",
+     "start": 34.69,
+     "end": 35.05
+    },
+    {
+     "word": "have",
+     "start": 35.05,
+     "end": 35.41
+    },
+    {
+     "word": "their",
+     "start": 35.41,
+     "end": 35.59
+    },
+    {
+     "word": "own",
+     "start": 35.59,
+     "end": 35.81
+    },
+    {
+     "word": "configuration.",
+     "start": 35.81,
+     "end": 36.19
+    },
+    {
+     "word": "Their",
+     "start": 37.37,
+     "end": 37.53
+    },
+    {
+     "word": "least-multiplier",
+     "start": 37.53,
+     "end": 38.23
+    },
+    {
+     "word": "results",
+     "start": 38.23,
+     "end": 38.43
+    },
+    {
+     "word": "take",
+     "start": 38.43,
+     "end": 38.73
+    },
+    {
+     "word": "a",
+     "start": 38.73,
+     "end": 38.87
+    },
+    {
+     "word": "logarithmic",
+     "start": 38.87,
+     "end": 39.37
+    },
+    {
+     "word": "bound",
+     "start": 39.37,
+     "end": 39.65
+    },
+    {
+     "word": "as",
+     "start": 39.65,
+     "end": 39.87
+    },
+    {
+     "word": "a",
+     "start": 39.87,
+     "end": 39.91
+    },
+    {
+     "word": "hypothesis,",
+     "start": 39.91,
+     "end": 40.27
+    },
+    {
+     "word": "and",
+     "start": 40.69,
+     "end": 41.19
+    },
+    {
+     "word": "the",
+     "start": 41.19,
+     "end": 41.27
+    },
+    {
+     "word": "effective",
+     "start": 41.27,
+     "end": 41.51
+    },
+    {
+     "word": "solution",
+     "start": 41.51,
+     "end": 41.93
+    },
+    {
+     "word": "supplies",
+     "start": 41.93,
+     "end": 42.33
+    },
+    {
+     "word": "it.",
+     "start": 42.33,
+     "end": 42.78
+    }
+   ]
+  },
+  {
+   "id": "c9b5",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 43.125,
+   "end": 52.38,
+   "holdEnd": 59.98,
+   "text": "So abc now has a claimed proof, and a Lean source whose statements match MathDB on our reading. A later version will report our build and check.",
+   "words": [
+    {
+     "word": "So",
+     "start": 43.47,
+     "end": 43.61
+    },
+    {
+     "word": "abc",
+     "start": 43.77,
+     "end": 44.11
+    },
+    {
+     "word": "now",
+     "start": 44.11,
+     "end": 44.83
+    },
+    {
+     "word": "has",
+     "start": 44.83,
+     "end": 45.09
+    },
+    {
+     "word": "a",
+     "start": 45.09,
+     "end": 45.17
+    },
+    {
+     "word": "claimed",
+     "start": 45.17,
+     "end": 45.43
+    },
+    {
+     "word": "proof,",
+     "start": 45.43,
+     "end": 45.75
+    },
+    {
+     "word": "and",
+     "start": 46.01,
+     "end": 46.33
+    },
+    {
+     "word": "a",
+     "start": 46.33,
+     "end": 46.41
+    },
+    {
+     "word": "Lean",
+     "start": 46.41,
+     "end": 46.57
+    },
+    {
+     "word": "source",
+     "start": 46.57,
+     "end": 46.83
+    },
+    {
+     "word": "whose",
+     "start": 46.83,
+     "end": 47.09
+    },
+    {
+     "word": "statements",
+     "start": 47.09,
+     "end": 47.43
+    },
+    {
+     "word": "match",
+     "start": 47.43,
+     "end": 47.77
+    },
+    {
+     "word": "MathDB",
+     "start": 47.77,
+     "end": 48.33
+    },
+    {
+     "word": "on",
+     "start": 48.33,
+     "end": 48.63
+    },
+    {
+     "word": "our",
+     "start": 48.63,
+     "end": 48.75
+    },
+    {
+     "word": "reading.",
+     "start": 48.75,
+     "end": 48.99
+    },
+    {
+     "word": "A",
+     "start": 49.81,
+     "end": 50.09
+    },
+    {
+     "word": "later",
+     "start": 50.09,
+     "end": 50.25
+    },
+    {
+     "word": "version",
+     "start": 50.25,
+     "end": 50.53
+    },
+    {
+     "word": "will",
+     "start": 50.53,
+     "end": 50.77
+    },
+    {
+     "word": "report",
+     "start": 50.77,
+     "end": 51.05
+    },
+    {
+     "word": "our",
+     "start": 51.05,
+     "end": 51.33
+    },
+    {
+     "word": "build",
+     "start": 51.33,
+     "end": 51.59
+    },
+    {
+     "word": "and",
+     "start": 51.59,
+     "end": 51.81
+    },
+    {
+     "word": "check.",
+     "start": 51.81,
+     "end": 52.38
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,705 @@
+{
+ "chapter": "c2",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c2.wav",
+ "duration": 54.86,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.8,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c2b1",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 8.8,
+   "holdEnd": 9.125,
+   "text": "Each prime counts once: 72 is 2 cubed times 3 squared, so its radical is 6.",
+   "words": [
+    {
+     "word": "Each",
+     "start": 2.25,
+     "end": 2.33
+    },
+    {
+     "word": "prime",
+     "start": 2.33,
+     "end": 2.59
+    },
+    {
+     "word": "counts",
+     "start": 2.59,
+     "end": 2.89
+    },
+    {
+     "word": "once:",
+     "start": 2.89,
+     "end": 3.23
+    },
+    {
+     "word": "72",
+     "start": 4.15,
+     "end": 4.79
+    },
+    {
+     "word": "is",
+     "start": 4.79,
+     "end": 5.23
+    },
+    {
+     "word": "2",
+     "start": 5.23,
+     "end": 5.53
+    },
+    {
+     "word": "cubed",
+     "start": 5.53,
+     "end": 5.87
+    },
+    {
+     "word": "times",
+     "start": 5.87,
+     "end": 6.27
+    },
+    {
+     "word": "3",
+     "start": 6.27,
+     "end": 6.63
+    },
+    {
+     "word": "squared,",
+     "start": 6.63,
+     "end": 6.93
+    },
+    {
+     "word": "so",
+     "start": 7.19,
+     "end": 7.47
+    },
+    {
+     "word": "its",
+     "start": 7.47,
+     "end": 7.63
+    },
+    {
+     "word": "radical",
+     "start": 7.63,
+     "end": 7.93
+    },
+    {
+     "word": "is",
+     "start": 7.93,
+     "end": 8.17
+    },
+    {
+     "word": "6.",
+     "start": 8.17,
+     "end": 8.8
+    }
+   ]
+  },
+  {
+   "id": "c2b2",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 9.125,
+   "end": 19.58,
+   "holdEnd": 20.18,
+   "text": "To compare triples of different sizes, take logarithms. The quality q is the logarithm of c, divided by the logarithm of the radical of abc.",
+   "words": [
+    {
+     "word": "To",
+     "start": 9.45,
+     "end": 9.5
+    },
+    {
+     "word": "compare",
+     "start": 9.49,
+     "end": 9.79
+    },
+    {
+     "word": "triples",
+     "start": 9.79,
+     "end": 10.25
+    },
+    {
+     "word": "of",
+     "start": 10.25,
+     "end": 10.37
+    },
+    {
+     "word": "different",
+     "start": 10.37,
+     "end": 10.59
+    },
+    {
+     "word": "sizes,",
+     "start": 10.59,
+     "end": 10.99
+    },
+    {
+     "word": "take",
+     "start": 11.29,
+     "end": 11.71
+    },
+    {
+     "word": "logarithms.",
+     "start": 11.71,
+     "end": 12.47
+    },
+    {
+     "word": "The",
+     "start": 13.27,
+     "end": 13.43
+    },
+    {
+     "word": "quality",
+     "start": 13.43,
+     "end": 13.65
+    },
+    {
+     "word": "q",
+     "start": 13.65,
+     "end": 14.05
+    },
+    {
+     "word": "is",
+     "start": 14.05,
+     "end": 14.49
+    },
+    {
+     "word": "the",
+     "start": 14.49,
+     "end": 14.65
+    },
+    {
+     "word": "logarithm",
+     "start": 14.65,
+     "end": 15.23
+    },
+    {
+     "word": "of",
+     "start": 15.23,
+     "end": 15.39
+    },
+    {
+     "word": "c,",
+     "start": 15.39,
+     "end": 15.57
+    },
+    {
+     "word": "divided",
+     "start": 15.57,
+     "end": 16.25
+    },
+    {
+     "word": "by",
+     "start": 16.25,
+     "end": 16.73
+    },
+    {
+     "word": "the",
+     "start": 16.73,
+     "end": 16.89
+    },
+    {
+     "word": "logarithm",
+     "start": 16.89,
+     "end": 17.45
+    },
+    {
+     "word": "of",
+     "start": 17.45,
+     "end": 17.67
+    },
+    {
+     "word": "the",
+     "start": 17.67,
+     "end": 17.79
+    },
+    {
+     "word": "radical",
+     "start": 17.79,
+     "end": 18.11
+    },
+    {
+     "word": "of",
+     "start": 18.11,
+     "end": 18.49
+    },
+    {
+     "word": "abc.",
+     "start": 18.49,
+     "end": 19.58
+    }
+   ]
+  },
+  {
+   "id": "c2b3",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 20.18,
+   "end": 30.14,
+   "holdEnd": 30.46,
+   "text": "Here is every such triple with c up to 20,000, by the size of c and its quality. Above the line q equals 1, c exceeds the radical.",
+   "words": [
+    {
+     "word": "Here",
+     "start": 20.78,
+     "end": 20.9
+    },
+    {
+     "word": "is",
+     "start": 20.9,
+     "end": 21.12
+    },
+    {
+     "word": "every",
+     "start": 21.12,
+     "end": 21.44
+    },
+    {
+     "word": "such",
+     "start": 21.44,
+     "end": 21.68
+    },
+    {
+     "word": "triple",
+     "start": 21.68,
+     "end": 22.02
+    },
+    {
+     "word": "with",
+     "start": 22.02,
+     "end": 22.38
+    },
+    {
+     "word": "c",
+     "start": 22.38,
+     "end": 22.62
+    },
+    {
+     "word": "up",
+     "start": 22.62,
+     "end": 23.0
+    },
+    {
+     "word": "to",
+     "start": 23.0,
+     "end": 23.16
+    },
+    {
+     "word": "20,000,",
+     "start": 23.16,
+     "end": 23.82
+    },
+    {
+     "word": "by",
+     "start": 23.96,
+     "end": 24.14
+    },
+    {
+     "word": "the",
+     "start": 24.14,
+     "end": 24.24
+    },
+    {
+     "word": "size",
+     "start": 24.24,
+     "end": 24.48
+    },
+    {
+     "word": "of",
+     "start": 24.48,
+     "end": 24.66
+    },
+    {
+     "word": "c",
+     "start": 24.66,
+     "end": 24.74
+    },
+    {
+     "word": "and",
+     "start": 24.74,
+     "end": 25.04
+    },
+    {
+     "word": "its",
+     "start": 25.04,
+     "end": 25.18
+    },
+    {
+     "word": "quality.",
+     "start": 25.18,
+     "end": 25.46
+    },
+    {
+     "word": "Above",
+     "start": 26.36,
+     "end": 26.58
+    },
+    {
+     "word": "the",
+     "start": 26.58,
+     "end": 26.78
+    },
+    {
+     "word": "line",
+     "start": 26.78,
+     "end": 27.06
+    },
+    {
+     "word": "q",
+     "start": 27.06,
+     "end": 27.48
+    },
+    {
+     "word": "equals",
+     "start": 27.48,
+     "end": 28.02
+    },
+    {
+     "word": "1,",
+     "start": 28.02,
+     "end": 28.3
+    },
+    {
+     "word": "c",
+     "start": 28.52,
+     "end": 28.84
+    },
+    {
+     "word": "exceeds",
+     "start": 28.84,
+     "end": 29.34
+    },
+    {
+     "word": "the",
+     "start": 29.34,
+     "end": 29.56
+    },
+    {
+     "word": "radical.",
+     "start": 29.56,
+     "end": 30.14
+    }
+   ]
+  },
+  {
+   "id": "c2b4",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 30.46,
+   "end": 43.41,
+   "holdEnd": 43.805,
+   "text": "The celebrated example 2 plus 109 times 3 to the power 10 equals 23 to the power 5. Its radical is 15,042, and its quality is about 1.630.",
+   "words": [
+    {
+     "word": "The",
+     "start": 30.78,
+     "end": 30.84
+    },
+    {
+     "word": "celebrated",
+     "start": 30.84,
+     "end": 31.18
+    },
+    {
+     "word": "example",
+     "start": 31.18,
+     "end": 31.6
+    },
+    {
+     "word": "2",
+     "start": 31.6,
+     "end": 32.12
+    },
+    {
+     "word": "plus",
+     "start": 32.12,
+     "end": 32.34
+    },
+    {
+     "word": "109",
+     "start": 32.34,
+     "end": 32.96
+    },
+    {
+     "word": "times",
+     "start": 32.96,
+     "end": 33.36
+    },
+    {
+     "word": "3",
+     "start": 33.36,
+     "end": 33.72
+    },
+    {
+     "word": "to",
+     "start": 33.72,
+     "end": 33.98
+    },
+    {
+     "word": "the",
+     "start": 33.98,
+     "end": 34.1
+    },
+    {
+     "word": "power",
+     "start": 34.1,
+     "end": 34.3
+    },
+    {
+     "word": "10",
+     "start": 34.3,
+     "end": 34.56
+    },
+    {
+     "word": "equals",
+     "start": 34.56,
+     "end": 34.96
+    },
+    {
+     "word": "23",
+     "start": 34.96,
+     "end": 35.34
+    },
+    {
+     "word": "to",
+     "start": 35.34,
+     "end": 35.72
+    },
+    {
+     "word": "the",
+     "start": 35.72,
+     "end": 35.82
+    },
+    {
+     "word": "power",
+     "start": 35.82,
+     "end": 36.0
+    },
+    {
+     "word": "5.",
+     "start": 36.0,
+     "end": 36.3
+    },
+    {
+     "word": "Its",
+     "start": 37.32,
+     "end": 37.52
+    },
+    {
+     "word": "radical",
+     "start": 37.52,
+     "end": 37.88
+    },
+    {
+     "word": "is",
+     "start": 37.88,
+     "end": 38.24
+    },
+    {
+     "word": "15,042,",
+     "start": 38.24,
+     "end": 39.74
+    },
+    {
+     "word": "and",
+     "start": 40.26,
+     "end": 40.78
+    },
+    {
+     "word": "its",
+     "start": 40.78,
+     "end": 40.94
+    },
+    {
+     "word": "quality",
+     "start": 40.94,
+     "end": 41.32
+    },
+    {
+     "word": "is",
+     "start": 41.32,
+     "end": 41.64
+    },
+    {
+     "word": "about",
+     "start": 41.64,
+     "end": 41.92
+    },
+    {
+     "word": "1.630.",
+     "start": 41.92,
+     "end": 43.41
+    }
+   ]
+  },
+  {
+   "id": "c2b5",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 43.805,
+   "end": 54.23,
+   "holdEnd": 54.86,
+   "text": "The conjecture allows such high qualities for individual triples. It says that for each fixed ε above 0, only finitely many triples have quality above 1 plus ε.",
+   "words": [
+    {
+     "word": "The",
+     "start": 44.2,
+     "end": 44.25
+    },
+    {
+     "word": "conjecture",
+     "start": 44.22,
+     "end": 44.66
+    },
+    {
+     "word": "allows",
+     "start": 44.66,
+     "end": 44.88
+    },
+    {
+     "word": "such",
+     "start": 44.88,
+     "end": 45.22
+    },
+    {
+     "word": "high",
+     "start": 45.22,
+     "end": 45.4
+    },
+    {
+     "word": "qualities",
+     "start": 45.4,
+     "end": 45.8
+    },
+    {
+     "word": "for",
+     "start": 45.8,
+     "end": 46.06
+    },
+    {
+     "word": "individual",
+     "start": 46.06,
+     "end": 46.32
+    },
+    {
+     "word": "triples.",
+     "start": 46.32,
+     "end": 46.88
+    },
+    {
+     "word": "It",
+     "start": 47.72,
+     "end": 47.86
+    },
+    {
+     "word": "says",
+     "start": 47.86,
+     "end": 48.1
+    },
+    {
+     "word": "that",
+     "start": 48.1,
+     "end": 48.4
+    },
+    {
+     "word": "for",
+     "start": 48.48,
+     "end": 48.66
+    },
+    {
+     "word": "each",
+     "start": 48.66,
+     "end": 48.84
+    },
+    {
+     "word": "fixed",
+     "start": 48.84,
+     "end": 49.14
+    },
+    {
+     "word": "ε",
+     "start": 49.14,
+     "end": 49.46
+    },
+    {
+     "word": "above",
+     "start": 49.46,
+     "end": 49.88
+    },
+    {
+     "word": "0,",
+     "start": 49.88,
+     "end": 50.2
+    },
+    {
+     "word": "only",
+     "start": 50.5,
+     "end": 50.84
+    },
+    {
+     "word": "finitely",
+     "start": 50.84,
+     "end": 51.32
+    },
+    {
+     "word": "many",
+     "start": 51.32,
+     "end": 51.54
+    },
+    {
+     "word": "triples",
+     "start": 51.54,
+     "end": 52.02
+    },
+    {
+     "word": "have",
+     "start": 52.02,
+     "end": 52.22
+    },
+    {
+     "word": "quality",
+     "start": 52.22,
+     "end": 52.64
+    },
+    {
+     "word": "above",
+     "start": 52.64,
+     "end": 52.94
+    },
+    {
+     "word": "1",
+     "start": 52.94,
+     "end": 53.2
+    },
+    {
+     "word": "plus",
+     "start": 53.2,
+     "end": 53.46
+    },
+    {
+     "word": "ε.",
+     "start": 53.46,
+     "end": 54.23
+    }
+   ]
+  }
+ ]
+}

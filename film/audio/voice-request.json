@@ -1,0 +1,197 @@
+{
+ "voice": "chatterbox-calm",
+ "lead": 0.25,
+ "sent_gap": 0.42,
+ "para_gap": 0.95,
+ "tail": 0.5,
+ "passages": [
+  {
+   "key": "fbe92963aceed32d363f1167ac3c46dd23b657a60ea2196bd1ec1dd66f4d0289",
+   "passage": "c1.1",
+   "paragraphs": [
+    [
+     "Three plus one hundred twenty-five is one hundred twenty-eight.",
+     "The three numbers are positive, and no two of them share a prime factor.",
+     "Their product is built from the primes two, three and five, so its radical, the product of those distinct primes, is thirty.",
+     "Yet the sum, one hundred twenty-eight, is larger.",
+     "The A B C conjecture, formulated by Masser and Oesterlay in nineteen eighty-five, asks how much larger c can be than the radical of A B C, when a plus b equals c and a and b share no prime."
+    ]
+   ]
+  },
+  {
+   "key": "46a287c25b58d0f3c32d4e4330195d9d51721a0932a19281effa5aceb70bd2a3",
+   "passage": "c2.1",
+   "paragraphs": [
+    [
+     "Each prime counts once:",
+     "seventy-two is two cubed times three squared, so its radical is six.",
+     "To compare triples of different sizes, take logarithms.",
+     "The quality q is the logarithm of c, divided by the logarithm of the radical of A B C."
+    ],
+    [
+     "Here is every such triple with c up to twenty thousand, by the size of c and its quality.",
+     "Above the line q equals one, c exceeds the radical.",
+     "The celebrated example two plus one hundred nine times three to the power ten equals twenty-three to the power five.",
+     "Its radical is fifteen thousand and forty-two, and its quality is about one point six three.",
+     "The conjecture allows such high qualities for individual triples.",
+     "It says that for each fixed epsilon above zero, only finitely many triples have quality above one plus epsilon."
+    ]
+   ]
+  },
+  {
+   "key": "f77b7511aad29c4e96d42bf5a72d99343d83ff67f6690d7439899ab605d7560d",
+   "passage": "c3.1",
+   "paragraphs": [
+    [
+     "In multiplier form:",
+     "for every real epsilon above zero, there is a constant K with c less than K times the radical of A B C to the power one plus epsilon, for every such triple.",
+     "The constant need not be effective."
+    ],
+    [
+     "The exponent one itself fails, even with a fixed multiplier.",
+     "Take a equal to one, c equal to three to the power two to the j, and b equal to c minus one.",
+     "Repeated squaring shows that two to the j plus two divides b.",
+     "So c over the radical is at least two to the j plus one, over three, which grows without bound.",
+     "The extra power epsilon is essential."
+    ]
+   ]
+  },
+  {
+   "key": "c146b11a0016b3e648fe21a04cac68443b68ab0f9eb66a8a92b2ad3e040095c6",
+   "passage": "c4.1",
+   "paragraphs": [
+    [
+     "For polynomials, the Mason Stothers theorem is the analogue:",
+     "degree replaces the logarithm of c, and the number of distinct roots replaces the logarithm of the radical.",
+     "A power bound is strong.",
+     "Take a primitive Fermat equation over the positive integers:",
+     "x to the n plus y to the n equals z to the n.",
+     "The radical of the product divides x y z, which is at most z cubed.",
+     "For a fixed epsilon, A B C would keep z to the power n minus three times one plus epsilon below a constant.",
+     "As z is at least two, all large n are excluded."
+    ],
+    [
+     "Mochizuki proposed a proof using inter-universal Teichmuller theory.",
+     "Two mathematicians dispute a step in its argument.",
+     "The December twenty twenty-six manuscript describes an independent approach."
+    ]
+   ]
+  },
+  {
+   "key": "4cbffc2a85b11d573deca53ab505007415b7e3a2bb9ae42b2a83f886eba62974",
+   "passage": "c5.1",
+   "paragraphs": [
+    [
+     "Open A I's manuscript is dated December eleventh, twenty twenty-six.",
+     "It was released with the Lean source the next day.",
+     "Independent refereeing remains pending.",
+     "Its Theorem A bounds c by the larger of a cutoff, a tower of six twos topped by ten to the fifteen times N, and the radical of A B C to the power one plus epsilon, where N is one plus the ceiling of one over epsilon.",
+     "Above the cutoff, the multiplier is one.",
+     "And since the radical and the cutoff are at least one, the cutoff plus one works as Math D B's constant K."
+    ]
+   ]
+  },
+  {
+   "key": "4c81a693ed02a73787cf42e3b41a820669452b6e9e5fc3580b332fc195c3ec70",
+   "passage": "c5.2",
+   "paragraphs": [
+    [
+     "Clause by clause, the Lean statement matches Math D B:",
+     "real epsilon above zero, positive a, b and c, coprime, a plus b equals c, the radical to the power one plus epsilon below c, and a finite set.",
+     "Co-primality is stated on the set of a, b and c.",
+     "In a positive sum this means that a and b share no prime, and it allows one plus one equals two.",
+     "Two variants, the multiplier and the quality forms, are each equivalent to Math D B's statement, on our reading of the source."
+    ]
+   ]
+  },
+  {
+   "key": "805da5c56c5f1beba178860c451aa879ca67c58fe23bd477cb260438ca8ec2cb",
+   "passage": "c6.1",
+   "paragraphs": [
+    [
+     "The proof measures each triple by H, the logarithm of c, and R, the logarithm of the radical.",
+     "If c is at least the radical to the power one plus epsilon, then R is at most one minus eta, times H, with eta equal to epsilon over one plus epsilon.",
+     "That is a fixed proportional deficit in R.",
+     "The manuscript's Proposition four point one forbids a long enough list of such triples at sufficiently separated heights.",
+     "So the exceptional heights are bounded, and finitely many triples go into one multiplier."
+    ]
+   ]
+  },
+  {
+   "key": "4f4f0b341c5964bf4a8a145fe92a08a55ae6097ec1db39fe0b945da5c2d374f3",
+   "passage": "c6.2",
+   "paragraphs": [
+    [
+     "Why should a deficit help?",
+     "For a nonzero rational number, the product formula says that its logarithmic sizes, at infinity and at every prime, add up to zero.",
+     "Imagine one integer of size at most half of H plus log a, divisible by half of the excess prime powers in a, b and c.",
+     "For two plus one hundred nine times three to the power ten, its total would be at most about minus three.",
+     "The product formula forbids that.",
+     "In the actual construction, the bound comes from choosing the smallest of three matrices at each place.",
+     "Comparing those choices needs another argument."
+    ]
+   ]
+  },
+  {
+   "key": "bce9a33d9969bc1bb832e7eca40fc94481d1dd154bff8ee8bdfb5f39f5e21c4e",
+   "passage": "c7.1",
+   "paragraphs": [
+    [
+     "A nonzero polynomial of degree at most D cannot have every term of degree at least half of D in each of three directions, x, y and x plus y.",
+     "It would be divisible by all three linear forms, to more than degree D in total.",
+     "In Witt coordinates, a direction has many slots in which to spend its degree.",
+     "The manuscript counts monomials and finds a nonzero polynomial meeting the conditions in all three systems."
+    ],
+    [
+     "In the manuscript's plan, each triple would give three integer matrices, called probes, and at every large prime a polynomial certificate that matches their Witt jets.",
+     "Theorem two point one asserts that these conditions are incompatible, under its size and spacing hypotheses.",
+     "Its proof compares tensors at all places, over a totally imaginary number field."
+    ]
+   ]
+  },
+  {
+   "key": "89dfc5500bb488cf422f428b647af6235c911c583461224c1fa2eef391303d5b",
+   "passage": "c8.1",
+   "paragraphs": [
+    [
+     "For the weak inequality, measure each triple by its ratio:",
+     "c over the radical to the power one plus epsilon.",
+     "The triple one, one, two has ratio two to the minus epsilon.",
+     "Theorem A, applied at half of epsilon, keeps every triple with c beyond a bound B below that ratio.",
+     "So the largest ratio occurs among the triples with c at most B.",
+     "For epsilon equal to u over v, the ratios raised to the power v are fractions of integers, compared exactly by cross multiplication.",
+     "The cutoff makes this an exhaustive search that terminates, with a bound far beyond a practical computation.",
+     "The manuscript attributes this explicit cutoff to a companion manuscript on Vojta's conjecture."
+    ]
+   ]
+  },
+  {
+   "key": "b7d768898fd41f83440d6d35ad52f0dda03f0577c36908be3acb154f7580f0f7",
+   "passage": "c9.1",
+   "paragraphs": [
+    [
+     "In the pinned Lean source, the three statements have proof bodies.",
+     "The multiplier form applies a rational reduction to a finite obstruction;",
+     "the other two forms follow from it.",
+     "Comparator is the acceptance check.",
+     "It compares the solution with a challenge file of statement templates under the same theorem names, and permits only three axioms."
+    ]
+   ]
+  },
+  {
+   "key": "5e8ccf98443d09ff5f8246a96bfd45d245d8e3bcbe2bc9610f572df863638ba1",
+   "passage": "c9.2",
+   "paragraphs": [
+    [
+     "We read the statements and proof bodies;",
+     "we have not yet rebuilt the development or run Comparator.",
+     "Independent refereeing of the manuscripts remains pending.",
+     "The effective statements have their own configuration.",
+     "Their least-multiplier results take a logarithmic bound as a hypothesis, and the effective solution supplies it.",
+     "So A B C now has a claimed proof, and a Lean source whose statements match Math D B on our reading.",
+     "A later version will report our build and check."
+    ]
+   ]
+  }
+ ]
+}

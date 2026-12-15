@@ -1,0 +1,1007 @@
+{
+ "chapter": "c5",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c5.wav",
+ "duration": 67.95,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.91,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c5b1",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 12.34,
+   "holdEnd": 12.73,
+   "text": "OpenAI's manuscript is dated December 11, 2026. It was released with the Lean source the next day. Independent refereeing remains pending.",
+   "words": [
+    {
+     "word": "OpenAI's",
+     "start": 2.25,
+     "end": 3.0
+    },
+    {
+     "word": "manuscript",
+     "start": 3.0,
+     "end": 3.3
+    },
+    {
+     "word": "is",
+     "start": 3.3,
+     "end": 3.8
+    },
+    {
+     "word": "dated",
+     "start": 3.8,
+     "end": 4.04
+    },
+    {
+     "word": "December",
+     "start": 4.04,
+     "end": 4.4
+    },
+    {
+     "word": "11,",
+     "start": 4.4,
+     "end": 4.76
+    },
+    {
+     "word": "2026.",
+     "start": 5.02,
+     "end": 5.76
+    },
+    {
+     "word": "It",
+     "start": 6.78,
+     "end": 6.96
+    },
+    {
+     "word": "was",
+     "start": 6.96,
+     "end": 7.08
+    },
+    {
+     "word": "released",
+     "start": 7.08,
+     "end": 7.44
+    },
+    {
+     "word": "with",
+     "start": 7.44,
+     "end": 7.7
+    },
+    {
+     "word": "the",
+     "start": 7.7,
+     "end": 7.8
+    },
+    {
+     "word": "Lean",
+     "start": 7.8,
+     "end": 8.0
+    },
+    {
+     "word": "source",
+     "start": 8.0,
+     "end": 8.3
+    },
+    {
+     "word": "the",
+     "start": 8.3,
+     "end": 8.56
+    },
+    {
+     "word": "next",
+     "start": 8.56,
+     "end": 8.74
+    },
+    {
+     "word": "day.",
+     "start": 8.74,
+     "end": 9.06
+    },
+    {
+     "word": "Independent",
+     "start": 9.88,
+     "end": 10.42
+    },
+    {
+     "word": "refereeing",
+     "start": 10.42,
+     "end": 11.2
+    },
+    {
+     "word": "remains",
+     "start": 11.2,
+     "end": 11.48
+    },
+    {
+     "word": "pending.",
+     "start": 11.48,
+     "end": 12.34
+    }
+   ]
+  },
+  {
+   "id": "c5b2",
+   "status": "claim",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 12.73,
+   "end": 25.69,
+   "holdEnd": 26.035,
+   "text": "Its Theorem A bounds c by the larger of a cutoff, a tower of six 2s topped by 10 to the 15 times N, and the radical of abc to the power 1 plus ε, where N is 1 plus the ceiling of 1 over ε.",
+   "words": [
+    {
+     "word": "Its",
+     "start": 13.12,
+     "end": 13.2
+    },
+    {
+     "word": "Theorem",
+     "start": 13.2,
+     "end": 13.5
+    },
+    {
+     "word": "A",
+     "start": 13.5,
+     "end": 13.84
+    },
+    {
+     "word": "bounds",
+     "start": 13.84,
+     "end": 14.26
+    },
+    {
+     "word": "c",
+     "start": 14.26,
+     "end": 14.48
+    },
+    {
+     "word": "by",
+     "start": 14.48,
+     "end": 14.74
+    },
+    {
+     "word": "the",
+     "start": 14.74,
+     "end": 14.82
+    },
+    {
+     "word": "larger",
+     "start": 14.82,
+     "end": 15.08
+    },
+    {
+     "word": "of",
+     "start": 15.08,
+     "end": 15.22
+    },
+    {
+     "word": "a",
+     "start": 15.22,
+     "end": 15.3
+    },
+    {
+     "word": "cutoff,",
+     "start": 15.3,
+     "end": 15.66
+    },
+    {
+     "word": "a",
+     "start": 15.8,
+     "end": 16.3
+    },
+    {
+     "word": "tower",
+     "start": 16.3,
+     "end": 16.58
+    },
+    {
+     "word": "of",
+     "start": 16.58,
+     "end": 16.78
+    },
+    {
+     "word": "six",
+     "start": 16.78,
+     "end": 17.089
+    },
+    {
+     "word": "2s",
+     "start": 17.089,
+     "end": 17.32
+    },
+    {
+     "word": "topped",
+     "start": 17.32,
+     "end": 17.54
+    },
+    {
+     "word": "by",
+     "start": 17.54,
+     "end": 17.78
+    },
+    {
+     "word": "10",
+     "start": 17.78,
+     "end": 18.0
+    },
+    {
+     "word": "to",
+     "start": 18.0,
+     "end": 18.18
+    },
+    {
+     "word": "the",
+     "start": 18.18,
+     "end": 18.28
+    },
+    {
+     "word": "15",
+     "start": 18.28,
+     "end": 18.52
+    },
+    {
+     "word": "times",
+     "start": 18.52,
+     "end": 18.88
+    },
+    {
+     "word": "N,",
+     "start": 18.88,
+     "end": 19.16
+    },
+    {
+     "word": "and",
+     "start": 19.34,
+     "end": 19.88
+    },
+    {
+     "word": "the",
+     "start": 19.88,
+     "end": 19.94
+    },
+    {
+     "word": "radical",
+     "start": 19.94,
+     "end": 20.16
+    },
+    {
+     "word": "of",
+     "start": 20.16,
+     "end": 20.44
+    },
+    {
+     "word": "abc",
+     "start": 20.44,
+     "end": 20.7
+    },
+    {
+     "word": "to",
+     "start": 20.7,
+     "end": 21.14
+    },
+    {
+     "word": "the",
+     "start": 21.14,
+     "end": 21.2
+    },
+    {
+     "word": "power",
+     "start": 21.2,
+     "end": 21.42
+    },
+    {
+     "word": "1",
+     "start": 21.42,
+     "end": 21.68
+    },
+    {
+     "word": "plus",
+     "start": 21.68,
+     "end": 21.96
+    },
+    {
+     "word": "ε,",
+     "start": 21.96,
+     "end": 22.28
+    },
+    {
+     "word": "where",
+     "start": 22.6,
+     "end": 23.1
+    },
+    {
+     "word": "N",
+     "start": 23.1,
+     "end": 23.3
+    },
+    {
+     "word": "is",
+     "start": 23.3,
+     "end": 23.5
+    },
+    {
+     "word": "1",
+     "start": 23.5,
+     "end": 23.66
+    },
+    {
+     "word": "plus",
+     "start": 23.66,
+     "end": 23.92
+    },
+    {
+     "word": "the",
+     "start": 23.92,
+     "end": 24.06
+    },
+    {
+     "word": "ceiling",
+     "start": 24.06,
+     "end": 24.32
+    },
+    {
+     "word": "of",
+     "start": 24.32,
+     "end": 24.56
+    },
+    {
+     "word": "1",
+     "start": 24.56,
+     "end": 24.72
+    },
+    {
+     "word": "over",
+     "start": 24.72,
+     "end": 24.98
+    },
+    {
+     "word": "ε.",
+     "start": 24.98,
+     "end": 25.69
+    }
+   ]
+  },
+  {
+   "id": "c5b3",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 26.035,
+   "end": 35.73,
+   "holdEnd": 36.32,
+   "text": "Above the cutoff, the multiplier is 1. And since the radical and the cutoff are at least 1, the cutoff plus 1 works as MathDB's constant K.",
+   "words": [
+    {
+     "word": "Above",
+     "start": 26.38,
+     "end": 26.52
+    },
+    {
+     "word": "the",
+     "start": 26.52,
+     "end": 26.74
+    },
+    {
+     "word": "cutoff,",
+     "start": 26.74,
+     "end": 27.24
+    },
+    {
+     "word": "the",
+     "start": 27.34,
+     "end": 27.78
+    },
+    {
+     "word": "multiplier",
+     "start": 27.78,
+     "end": 28.22
+    },
+    {
+     "word": "is",
+     "start": 28.22,
+     "end": 28.66
+    },
+    {
+     "word": "1.",
+     "start": 28.66,
+     "end": 28.86
+    },
+    {
+     "word": "And",
+     "start": 29.82,
+     "end": 30.04
+    },
+    {
+     "word": "since",
+     "start": 30.08,
+     "end": 30.34
+    },
+    {
+     "word": "the",
+     "start": 30.34,
+     "end": 30.52
+    },
+    {
+     "word": "radical",
+     "start": 30.52,
+     "end": 30.76
+    },
+    {
+     "word": "and",
+     "start": 30.76,
+     "end": 31.04
+    },
+    {
+     "word": "the",
+     "start": 31.04,
+     "end": 31.12
+    },
+    {
+     "word": "cutoff",
+     "start": 31.12,
+     "end": 31.44
+    },
+    {
+     "word": "are",
+     "start": 31.44,
+     "end": 31.58
+    },
+    {
+     "word": "at",
+     "start": 31.58,
+     "end": 31.66
+    },
+    {
+     "word": "least",
+     "start": 31.66,
+     "end": 31.88
+    },
+    {
+     "word": "1,",
+     "start": 31.88,
+     "end": 32.12
+    },
+    {
+     "word": "the",
+     "start": 32.4,
+     "end": 32.78
+    },
+    {
+     "word": "cutoff",
+     "start": 32.78,
+     "end": 33.12
+    },
+    {
+     "word": "plus",
+     "start": 33.12,
+     "end": 33.32
+    },
+    {
+     "word": "1",
+     "start": 33.32,
+     "end": 33.6
+    },
+    {
+     "word": "works",
+     "start": 33.6,
+     "end": 33.88
+    },
+    {
+     "word": "as",
+     "start": 33.88,
+     "end": 34.08
+    },
+    {
+     "word": "MathDB's",
+     "start": 34.08,
+     "end": 34.76
+    },
+    {
+     "word": "constant",
+     "start": 34.76,
+     "end": 34.96
+    },
+    {
+     "word": "K.",
+     "start": 34.96,
+     "end": 35.73
+    }
+   ]
+  },
+  {
+   "id": "c5b4",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 36.32,
+   "end": 50.1,
+   "holdEnd": 50.465,
+   "text": "Clause by clause, the Lean statement matches MathDB: real ε above 0, positive a, b and c, coprime, a plus b equals c, the radical to the power 1 plus ε below c, and a finite set.",
+   "words": [
+    {
+     "word": "Clause",
+     "start": 36.8,
+     "end": 36.97
+    },
+    {
+     "word": "by",
+     "start": 36.97,
+     "end": 37.13
+    },
+    {
+     "word": "clause,",
+     "start": 37.13,
+     "end": 37.45
+    },
+    {
+     "word": "the",
+     "start": 37.69,
+     "end": 37.97
+    },
+    {
+     "word": "Lean",
+     "start": 37.97,
+     "end": 38.17
+    },
+    {
+     "word": "statement",
+     "start": 38.17,
+     "end": 38.47
+    },
+    {
+     "word": "matches",
+     "start": 38.47,
+     "end": 38.91
+    },
+    {
+     "word": "MathDB:",
+     "start": 38.91,
+     "end": 39.51
+    },
+    {
+     "word": "real",
+     "start": 40.47,
+     "end": 40.67
+    },
+    {
+     "word": "ε",
+     "start": 40.67,
+     "end": 40.99
+    },
+    {
+     "word": "above",
+     "start": 40.99,
+     "end": 41.47
+    },
+    {
+     "word": "0,",
+     "start": 41.47,
+     "end": 41.83
+    },
+    {
+     "word": "positive",
+     "start": 42.05,
+     "end": 42.39
+    },
+    {
+     "word": "a,",
+     "start": 42.39,
+     "end": 42.71
+    },
+    {
+     "word": "b",
+     "start": 42.79,
+     "end": 42.87
+    },
+    {
+     "word": "and",
+     "start": 42.95,
+     "end": 43.05
+    },
+    {
+     "word": "c,",
+     "start": 43.05,
+     "end": 43.23
+    },
+    {
+     "word": "coprime,",
+     "start": 43.45,
+     "end": 44.19
+    },
+    {
+     "word": "a",
+     "start": 44.23,
+     "end": 44.53
+    },
+    {
+     "word": "plus",
+     "start": 44.53,
+     "end": 44.75
+    },
+    {
+     "word": "b",
+     "start": 44.75,
+     "end": 44.93
+    },
+    {
+     "word": "equals",
+     "start": 44.93,
+     "end": 45.17
+    },
+    {
+     "word": "c,",
+     "start": 45.17,
+     "end": 45.39
+    },
+    {
+     "word": "the",
+     "start": 45.65,
+     "end": 46.15
+    },
+    {
+     "word": "radical",
+     "start": 46.15,
+     "end": 46.39
+    },
+    {
+     "word": "to",
+     "start": 46.39,
+     "end": 46.61
+    },
+    {
+     "word": "the",
+     "start": 46.61,
+     "end": 46.69
+    },
+    {
+     "word": "power",
+     "start": 46.69,
+     "end": 46.95
+    },
+    {
+     "word": "1",
+     "start": 46.95,
+     "end": 47.15
+    },
+    {
+     "word": "plus",
+     "start": 47.15,
+     "end": 47.41
+    },
+    {
+     "word": "ε",
+     "start": 47.41,
+     "end": 47.73
+    },
+    {
+     "word": "below",
+     "start": 47.73,
+     "end": 48.19
+    },
+    {
+     "word": "c,",
+     "start": 48.19,
+     "end": 48.49
+    },
+    {
+     "word": "and",
+     "start": 48.71,
+     "end": 49.23
+    },
+    {
+     "word": "a",
+     "start": 49.23,
+     "end": 49.31
+    },
+    {
+     "word": "finite",
+     "start": 49.31,
+     "end": 49.55
+    },
+    {
+     "word": "set.",
+     "start": 49.55,
+     "end": 50.1
+    }
+   ]
+  },
+  {
+   "id": "c5b5",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 50.465,
+   "end": 59.7,
+   "holdEnd": 60.075,
+   "text": "Coprimality is stated on the set of a, b and c. In a positive sum this means that a and b share no prime, and it allows 1 plus 1 equals 2.",
+   "words": [
+    {
+     "word": "Coprimality",
+     "start": 50.83,
+     "end": 51.49
+    },
+    {
+     "word": "is",
+     "start": 51.49,
+     "end": 51.79
+    },
+    {
+     "word": "stated",
+     "start": 51.79,
+     "end": 52.03
+    },
+    {
+     "word": "on",
+     "start": 52.03,
+     "end": 52.27
+    },
+    {
+     "word": "the",
+     "start": 52.27,
+     "end": 52.35
+    },
+    {
+     "word": "set",
+     "start": 52.35,
+     "end": 52.55
+    },
+    {
+     "word": "of",
+     "start": 52.55,
+     "end": 52.79
+    },
+    {
+     "word": "a,",
+     "start": 52.79,
+     "end": 52.97
+    },
+    {
+     "word": "b",
+     "start": 53.09,
+     "end": 53.25
+    },
+    {
+     "word": "and",
+     "start": 53.37,
+     "end": 53.59
+    },
+    {
+     "word": "c.",
+     "start": 53.59,
+     "end": 53.77
+    },
+    {
+     "word": "In",
+     "start": 54.67,
+     "end": 54.85
+    },
+    {
+     "word": "a",
+     "start": 54.85,
+     "end": 54.89
+    },
+    {
+     "word": "positive",
+     "start": 54.89,
+     "end": 55.15
+    },
+    {
+     "word": "sum",
+     "start": 55.15,
+     "end": 55.47
+    },
+    {
+     "word": "this",
+     "start": 55.61,
+     "end": 55.73
+    },
+    {
+     "word": "means",
+     "start": 55.73,
+     "end": 55.97
+    },
+    {
+     "word": "that",
+     "start": 55.97,
+     "end": 56.19
+    },
+    {
+     "word": "a",
+     "start": 56.19,
+     "end": 56.27
+    },
+    {
+     "word": "and",
+     "start": 56.27,
+     "end": 56.41
+    },
+    {
+     "word": "b",
+     "start": 56.41,
+     "end": 56.59
+    },
+    {
+     "word": "share",
+     "start": 56.59,
+     "end": 56.79
+    },
+    {
+     "word": "no",
+     "start": 56.79,
+     "end": 56.97
+    },
+    {
+     "word": "prime,",
+     "start": 56.97,
+     "end": 57.21
+    },
+    {
+     "word": "and",
+     "start": 57.43,
+     "end": 57.87
+    },
+    {
+     "word": "it",
+     "start": 57.87,
+     "end": 57.97
+    },
+    {
+     "word": "allows",
+     "start": 57.97,
+     "end": 58.17
+    },
+    {
+     "word": "1",
+     "start": 58.17,
+     "end": 58.41
+    },
+    {
+     "word": "plus",
+     "start": 58.41,
+     "end": 58.63
+    },
+    {
+     "word": "1",
+     "start": 58.63,
+     "end": 58.83
+    },
+    {
+     "word": "equals",
+     "start": 58.83,
+     "end": 59.07
+    },
+    {
+     "word": "2.",
+     "start": 59.07,
+     "end": 59.7
+    }
+   ]
+  },
+  {
+   "id": "c5b6",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 60.075,
+   "end": 67.31,
+   "holdEnd": 67.95,
+   "text": "Two variants, the multiplier and the quality forms, are each equivalent to MathDB's statement, on our reading of the source.",
+   "words": [
+    {
+     "word": "Two",
+     "start": 60.45,
+     "end": 60.51
+    },
+    {
+     "word": "variants,",
+     "start": 60.51,
+     "end": 60.87
+    },
+    {
+     "word": "the",
+     "start": 61.19,
+     "end": 61.39
+    },
+    {
+     "word": "multiplier",
+     "start": 61.39,
+     "end": 61.83
+    },
+    {
+     "word": "and",
+     "start": 61.83,
+     "end": 62.21
+    },
+    {
+     "word": "the",
+     "start": 62.21,
+     "end": 62.31
+    },
+    {
+     "word": "quality",
+     "start": 62.31,
+     "end": 62.59
+    },
+    {
+     "word": "forms,",
+     "start": 62.59,
+     "end": 62.99
+    },
+    {
+     "word": "are",
+     "start": 63.25,
+     "end": 63.63
+    },
+    {
+     "word": "each",
+     "start": 63.63,
+     "end": 63.83
+    },
+    {
+     "word": "equivalent",
+     "start": 63.83,
+     "end": 64.25
+    },
+    {
+     "word": "to",
+     "start": 64.25,
+     "end": 64.49
+    },
+    {
+     "word": "MathDB's",
+     "start": 64.49,
+     "end": 65.17
+    },
+    {
+     "word": "statement,",
+     "start": 65.17,
+     "end": 65.47
+    },
+    {
+     "word": "on",
+     "start": 65.47,
+     "end": 66.01
+    },
+    {
+     "word": "our",
+     "start": 66.01,
+     "end": 66.19
+    },
+    {
+     "word": "reading",
+     "start": 66.19,
+     "end": 66.41
+    },
+    {
+     "word": "of",
+     "start": 66.41,
+     "end": 66.57
+    },
+    {
+     "word": "the",
+     "start": 66.57,
+     "end": 66.65
+    },
+    {
+     "word": "source.",
+     "start": 66.65,
+     "end": 67.31
+    }
+   ]
+  }
+ ]
+}

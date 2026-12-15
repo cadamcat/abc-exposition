@@ -1,0 +1,1037 @@
+{
+ "chapter": "c6",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c6.wav",
+ "duration": 69.35,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.93,
+   "where": "chapter start",
+   "reason": [
+    "title card held 2 s, first picture 0.25 s before the first word"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c6b1",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 18.26,
+   "holdEnd": 18.63,
+   "text": "The proof measures each triple by H, the logarithm of c, and R, the logarithm of the radical. If c is at least the radical to the power 1 plus ε, then R is at most 1 minus η, times H, with η equal to ε over 1 plus ε.",
+   "words": [
+    {
+     "word": "The",
+     "start": 2.25,
+     "end": 2.32
+    },
+    {
+     "word": "proof",
+     "start": 2.32,
+     "end": 2.48
+    },
+    {
+     "word": "measures",
+     "start": 2.48,
+     "end": 2.76
+    },
+    {
+     "word": "each",
+     "start": 2.76,
+     "end": 3.08
+    },
+    {
+     "word": "triple",
+     "start": 3.08,
+     "end": 3.36
+    },
+    {
+     "word": "by",
+     "start": 3.36,
+     "end": 3.54
+    },
+    {
+     "word": "H,",
+     "start": 3.54,
+     "end": 3.84
+    },
+    {
+     "word": "the",
+     "start": 3.96,
+     "end": 4.16
+    },
+    {
+     "word": "logarithm",
+     "start": 4.16,
+     "end": 4.66
+    },
+    {
+     "word": "of",
+     "start": 4.66,
+     "end": 4.78
+    },
+    {
+     "word": "c,",
+     "start": 4.78,
+     "end": 4.9
+    },
+    {
+     "word": "and",
+     "start": 5.16,
+     "end": 5.6
+    },
+    {
+     "word": "R,",
+     "start": 5.6,
+     "end": 5.8
+    },
+    {
+     "word": "the",
+     "start": 5.98,
+     "end": 6.2
+    },
+    {
+     "word": "logarithm",
+     "start": 6.2,
+     "end": 6.72
+    },
+    {
+     "word": "of",
+     "start": 6.72,
+     "end": 6.88
+    },
+    {
+     "word": "the",
+     "start": 6.88,
+     "end": 7.0
+    },
+    {
+     "word": "radical.",
+     "start": 7.0,
+     "end": 7.26
+    },
+    {
+     "word": "If",
+     "start": 8.12,
+     "end": 8.32
+    },
+    {
+     "word": "c",
+     "start": 8.32,
+     "end": 8.46
+    },
+    {
+     "word": "is",
+     "start": 8.46,
+     "end": 8.78
+    },
+    {
+     "word": "at",
+     "start": 8.78,
+     "end": 8.94
+    },
+    {
+     "word": "least",
+     "start": 8.94,
+     "end": 9.18
+    },
+    {
+     "word": "the",
+     "start": 9.18,
+     "end": 9.3
+    },
+    {
+     "word": "radical",
+     "start": 9.3,
+     "end": 9.52
+    },
+    {
+     "word": "to",
+     "start": 9.52,
+     "end": 9.9
+    },
+    {
+     "word": "the",
+     "start": 9.9,
+     "end": 9.98
+    },
+    {
+     "word": "power",
+     "start": 9.98,
+     "end": 10.24
+    },
+    {
+     "word": "1",
+     "start": 10.24,
+     "end": 10.48
+    },
+    {
+     "word": "plus",
+     "start": 10.48,
+     "end": 10.72
+    },
+    {
+     "word": "ε,",
+     "start": 10.72,
+     "end": 11.06
+    },
+    {
+     "word": "then",
+     "start": 11.4,
+     "end": 11.92
+    },
+    {
+     "word": "R",
+     "start": 11.92,
+     "end": 12.16
+    },
+    {
+     "word": "is",
+     "start": 12.16,
+     "end": 12.4
+    },
+    {
+     "word": "at",
+     "start": 12.4,
+     "end": 12.52
+    },
+    {
+     "word": "most",
+     "start": 12.52,
+     "end": 12.82
+    },
+    {
+     "word": "1",
+     "start": 12.82,
+     "end": 13.06
+    },
+    {
+     "word": "minus",
+     "start": 13.06,
+     "end": 13.34
+    },
+    {
+     "word": "η,",
+     "start": 13.34,
+     "end": 13.64
+    },
+    {
+     "word": "times",
+     "start": 13.84,
+     "end": 14.24
+    },
+    {
+     "word": "H,",
+     "start": 14.24,
+     "end": 14.56
+    },
+    {
+     "word": "with",
+     "start": 14.86,
+     "end": 15.36
+    },
+    {
+     "word": "η",
+     "start": 15.36,
+     "end": 15.58
+    },
+    {
+     "word": "equal",
+     "start": 15.58,
+     "end": 15.9
+    },
+    {
+     "word": "to",
+     "start": 15.9,
+     "end": 16.18
+    },
+    {
+     "word": "ε",
+     "start": 16.18,
+     "end": 16.44
+    },
+    {
+     "word": "over",
+     "start": 16.44,
+     "end": 16.92
+    },
+    {
+     "word": "1",
+     "start": 16.92,
+     "end": 17.14
+    },
+    {
+     "word": "plus",
+     "start": 17.14,
+     "end": 17.42
+    },
+    {
+     "word": "ε.",
+     "start": 17.42,
+     "end": 18.26
+    }
+   ]
+  },
+  {
+   "id": "c6b2",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 18.63,
+   "end": 21.39,
+   "holdEnd": 21.775,
+   "text": "That is a fixed proportional deficit in R.",
+   "words": [
+    {
+     "word": "That",
+     "start": 19.0,
+     "end": 19.06
+    },
+    {
+     "word": "is",
+     "start": 19.06,
+     "end": 19.18
+    },
+    {
+     "word": "a",
+     "start": 19.18,
+     "end": 19.26
+    },
+    {
+     "word": "fixed",
+     "start": 19.26,
+     "end": 19.52
+    },
+    {
+     "word": "proportional",
+     "start": 19.52,
+     "end": 19.8
+    },
+    {
+     "word": "deficit",
+     "start": 19.8,
+     "end": 20.42
+    },
+    {
+     "word": "in",
+     "start": 20.42,
+     "end": 20.84
+    },
+    {
+     "word": "R.",
+     "start": 20.84,
+     "end": 21.39
+    }
+   ]
+  },
+  {
+   "id": "c6b3",
+   "status": "claim",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 21.775,
+   "end": 33.19,
+   "holdEnd": 33.76,
+   "text": "The manuscript's Proposition 4.1 forbids a long enough list of such triples at sufficiently separated heights. So the exceptional heights are bounded, and finitely many triples go into one multiplier.",
+   "words": [
+    {
+     "word": "The",
+     "start": 22.16,
+     "end": 22.21
+    },
+    {
+     "word": "manuscript's",
+     "start": 22.18,
+     "end": 22.76
+    },
+    {
+     "word": "Proposition",
+     "start": 22.76,
+     "end": 23.02
+    },
+    {
+     "word": "4.1",
+     "start": 23.02,
+     "end": 23.94
+    },
+    {
+     "word": "forbids",
+     "start": 23.94,
+     "end": 24.7
+    },
+    {
+     "word": "a",
+     "start": 24.7,
+     "end": 24.78
+    },
+    {
+     "word": "long",
+     "start": 24.78,
+     "end": 24.94
+    },
+    {
+     "word": "enough",
+     "start": 24.94,
+     "end": 25.12
+    },
+    {
+     "word": "list",
+     "start": 25.12,
+     "end": 25.42
+    },
+    {
+     "word": "of",
+     "start": 25.42,
+     "end": 25.56
+    },
+    {
+     "word": "such",
+     "start": 25.56,
+     "end": 25.76
+    },
+    {
+     "word": "triples",
+     "start": 25.76,
+     "end": 26.22
+    },
+    {
+     "word": "at",
+     "start": 26.22,
+     "end": 26.42
+    },
+    {
+     "word": "sufficiently",
+     "start": 26.42,
+     "end": 26.72
+    },
+    {
+     "word": "separated",
+     "start": 26.72,
+     "end": 27.14
+    },
+    {
+     "word": "heights.",
+     "start": 27.14,
+     "end": 27.6
+    },
+    {
+     "word": "So",
+     "start": 28.58,
+     "end": 28.84
+    },
+    {
+     "word": "the",
+     "start": 28.84,
+     "end": 29.0
+    },
+    {
+     "word": "exceptional",
+     "start": 29.0,
+     "end": 29.34
+    },
+    {
+     "word": "heights",
+     "start": 29.34,
+     "end": 29.72
+    },
+    {
+     "word": "are",
+     "start": 29.72,
+     "end": 29.88
+    },
+    {
+     "word": "bounded,",
+     "start": 29.88,
+     "end": 30.2
+    },
+    {
+     "word": "and",
+     "start": 30.4,
+     "end": 30.64
+    },
+    {
+     "word": "finitely",
+     "start": 30.64,
+     "end": 31.14
+    },
+    {
+     "word": "many",
+     "start": 31.14,
+     "end": 31.36
+    },
+    {
+     "word": "triples",
+     "start": 31.36,
+     "end": 31.82
+    },
+    {
+     "word": "go",
+     "start": 31.82,
+     "end": 31.96
+    },
+    {
+     "word": "into",
+     "start": 31.96,
+     "end": 32.16
+    },
+    {
+     "word": "one",
+     "start": 32.16,
+     "end": 32.34
+    },
+    {
+     "word": "multiplier.",
+     "start": 32.34,
+     "end": 33.19
+    }
+   ]
+  },
+  {
+   "id": "c6b4",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 33.76,
+   "end": 43.69,
+   "holdEnd": 43.985,
+   "text": "Why should a deficit help? For a nonzero rational number, the product formula says that its logarithmic sizes, at infinity and at every prime, add up to 0.",
+   "words": [
+    {
+     "word": "Why",
+     "start": 34.29,
+     "end": 34.35
+    },
+    {
+     "word": "should",
+     "start": 34.35,
+     "end": 34.51
+    },
+    {
+     "word": "a",
+     "start": 34.51,
+     "end": 34.59
+    },
+    {
+     "word": "deficit",
+     "start": 34.59,
+     "end": 34.85
+    },
+    {
+     "word": "help?",
+     "start": 34.85,
+     "end": 35.23
+    },
+    {
+     "word": "For",
+     "start": 35.95,
+     "end": 36.23
+    },
+    {
+     "word": "a",
+     "start": 36.23,
+     "end": 36.35
+    },
+    {
+     "word": "nonzero",
+     "start": 36.35,
+     "end": 36.77
+    },
+    {
+     "word": "rational",
+     "start": 36.77,
+     "end": 37.03
+    },
+    {
+     "word": "number,",
+     "start": 37.03,
+     "end": 37.45
+    },
+    {
+     "word": "the",
+     "start": 37.65,
+     "end": 37.83
+    },
+    {
+     "word": "product",
+     "start": 37.83,
+     "end": 38.11
+    },
+    {
+     "word": "formula",
+     "start": 38.11,
+     "end": 38.45
+    },
+    {
+     "word": "says",
+     "start": 38.45,
+     "end": 38.83
+    },
+    {
+     "word": "that",
+     "start": 38.83,
+     "end": 39.17
+    },
+    {
+     "word": "its",
+     "start": 39.17,
+     "end": 39.33
+    },
+    {
+     "word": "logarithmic",
+     "start": 39.33,
+     "end": 39.95
+    },
+    {
+     "word": "sizes,",
+     "start": 39.95,
+     "end": 40.27
+    },
+    {
+     "word": "at",
+     "start": 40.65,
+     "end": 40.85
+    },
+    {
+     "word": "infinity",
+     "start": 40.85,
+     "end": 41.19
+    },
+    {
+     "word": "and",
+     "start": 41.19,
+     "end": 41.61
+    },
+    {
+     "word": "at",
+     "start": 41.61,
+     "end": 41.75
+    },
+    {
+     "word": "every",
+     "start": 41.75,
+     "end": 41.95
+    },
+    {
+     "word": "prime,",
+     "start": 41.95,
+     "end": 42.25
+    },
+    {
+     "word": "add",
+     "start": 42.49,
+     "end": 42.73
+    },
+    {
+     "word": "up",
+     "start": 42.73,
+     "end": 42.91
+    },
+    {
+     "word": "to",
+     "start": 42.91,
+     "end": 43.07
+    },
+    {
+     "word": "0.",
+     "start": 43.07,
+     "end": 43.69
+    }
+   ]
+  },
+  {
+   "id": "c6b5",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 43.985,
+   "end": 59.94,
+   "holdEnd": 60.265,
+   "text": "Imagine one integer of size at most half of H plus log a, divisible by half of the excess prime powers in a, b and c. For 2 plus 109 times 3 to the power 10, its total would be at most about minus 3. The product formula forbids that.",
+   "words": [
+    {
+     "word": "Imagine",
+     "start": 44.28,
+     "end": 44.57
+    },
+    {
+     "word": "one",
+     "start": 44.57,
+     "end": 44.77
+    },
+    {
+     "word": "integer",
+     "start": 44.77,
+     "end": 45.09
+    },
+    {
+     "word": "of",
+     "start": 45.09,
+     "end": 45.29
+    },
+    {
+     "word": "size",
+     "start": 45.29,
+     "end": 45.49
+    },
+    {
+     "word": "at",
+     "start": 45.49,
+     "end": 45.79
+    },
+    {
+     "word": "most",
+     "start": 45.79,
+     "end": 45.97
+    },
+    {
+     "word": "half",
+     "start": 45.97,
+     "end": 46.21
+    },
+    {
+     "word": "of",
+     "start": 46.21,
+     "end": 46.39
+    },
+    {
+     "word": "H",
+     "start": 46.39,
+     "end": 46.57
+    },
+    {
+     "word": "plus",
+     "start": 46.57,
+     "end": 46.91
+    },
+    {
+     "word": "log",
+     "start": 46.91,
+     "end": 47.19
+    },
+    {
+     "word": "a,",
+     "start": 47.19,
+     "end": 47.45
+    },
+    {
+     "word": "divisible",
+     "start": 47.63,
+     "end": 48.37
+    },
+    {
+     "word": "by",
+     "start": 48.37,
+     "end": 48.53
+    },
+    {
+     "word": "half",
+     "start": 48.53,
+     "end": 48.77
+    },
+    {
+     "word": "of",
+     "start": 48.77,
+     "end": 48.91
+    },
+    {
+     "word": "the",
+     "start": 48.91,
+     "end": 49.03
+    },
+    {
+     "word": "excess",
+     "start": 49.03,
+     "end": 49.29
+    },
+    {
+     "word": "prime",
+     "start": 49.29,
+     "end": 49.57
+    },
+    {
+     "word": "powers",
+     "start": 49.57,
+     "end": 50.05
+    },
+    {
+     "word": "in",
+     "start": 50.05,
+     "end": 50.37
+    },
+    {
+     "word": "a,",
+     "start": 50.37,
+     "end": 50.51
+    },
+    {
+     "word": "b",
+     "start": 50.65,
+     "end": 50.81
+    },
+    {
+     "word": "and",
+     "start": 50.91,
+     "end": 51.09
+    },
+    {
+     "word": "c.",
+     "start": 51.09,
+     "end": 51.23
+    },
+    {
+     "word": "For",
+     "start": 52.19,
+     "end": 52.45
+    },
+    {
+     "word": "2",
+     "start": 52.45,
+     "end": 52.65
+    },
+    {
+     "word": "plus",
+     "start": 52.65,
+     "end": 52.87
+    },
+    {
+     "word": "109",
+     "start": 52.87,
+     "end": 53.55
+    },
+    {
+     "word": "times",
+     "start": 53.55,
+     "end": 53.81
+    },
+    {
+     "word": "3",
+     "start": 53.81,
+     "end": 54.13
+    },
+    {
+     "word": "to",
+     "start": 54.13,
+     "end": 54.25
+    },
+    {
+     "word": "the",
+     "start": 54.25,
+     "end": 54.35
+    },
+    {
+     "word": "power",
+     "start": 54.35,
+     "end": 54.53
+    },
+    {
+     "word": "10,",
+     "start": 54.53,
+     "end": 54.79
+    },
+    {
+     "word": "its",
+     "start": 55.07,
+     "end": 55.53
+    },
+    {
+     "word": "total",
+     "start": 55.53,
+     "end": 55.77
+    },
+    {
+     "word": "would",
+     "start": 55.77,
+     "end": 55.93
+    },
+    {
+     "word": "be",
+     "start": 55.93,
+     "end": 56.11
+    },
+    {
+     "word": "at",
+     "start": 56.11,
+     "end": 56.33
+    },
+    {
+     "word": "most",
+     "start": 56.33,
+     "end": 56.57
+    },
+    {
+     "word": "about",
+     "start": 56.57,
+     "end": 56.77
+    },
+    {
+     "word": "minus",
+     "start": 56.77,
+     "end": 57.01
+    },
+    {
+     "word": "3.",
+     "start": 57.01,
+     "end": 57.35
+    },
+    {
+     "word": "The",
+     "start": 58.13,
+     "end": 58.39
+    },
+    {
+     "word": "product",
+     "start": 58.39,
+     "end": 58.63
+    },
+    {
+     "word": "formula",
+     "start": 58.63,
+     "end": 58.97
+    },
+    {
+     "word": "forbids",
+     "start": 58.97,
+     "end": 59.57
+    },
+    {
+     "word": "that.",
+     "start": 59.57,
+     "end": 59.94
+    }
+   ]
+  },
+  {
+   "id": "c6b6",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "2.1",
+   "start": 60.265,
+   "end": 68.71,
+   "holdEnd": 69.35,
+   "text": "In the actual construction, the bound comes from choosing the smallest of three matrices at each place. Comparing those choices needs another argument.",
+   "words": [
+    {
+     "word": "In",
+     "start": 60.59,
+     "end": 60.65
+    },
+    {
+     "word": "the",
+     "start": 60.65,
+     "end": 60.73
+    },
+    {
+     "word": "actual",
+     "start": 60.73,
+     "end": 61.03
+    },
+    {
+     "word": "construction,",
+     "start": 61.03,
+     "end": 61.47
+    },
+    {
+     "word": "the",
+     "start": 61.81,
+     "end": 62.05
+    },
+    {
+     "word": "bound",
+     "start": 62.05,
+     "end": 62.27
+    },
+    {
+     "word": "comes",
+     "start": 62.27,
+     "end": 62.57
+    },
+    {
+     "word": "from",
+     "start": 62.57,
+     "end": 62.85
+    },
+    {
+     "word": "choosing",
+     "start": 62.85,
+     "end": 63.17
+    },
+    {
+     "word": "the",
+     "start": 63.17,
+     "end": 63.37
+    },
+    {
+     "word": "smallest",
+     "start": 63.37,
+     "end": 63.67
+    },
+    {
+     "word": "of",
+     "start": 63.67,
+     "end": 63.91
+    },
+    {
+     "word": "three",
+     "start": 63.91,
+     "end": 64.07
+    },
+    {
+     "word": "matrices",
+     "start": 64.07,
+     "end": 64.43
+    },
+    {
+     "word": "at",
+     "start": 64.43,
+     "end": 64.91
+    },
+    {
+     "word": "each",
+     "start": 64.91,
+     "end": 65.07
+    },
+    {
+     "word": "place.",
+     "start": 65.07,
+     "end": 65.37
+    },
+    {
+     "word": "Comparing",
+     "start": 66.29,
+     "end": 66.87
+    },
+    {
+     "word": "those",
+     "start": 66.87,
+     "end": 67.05
+    },
+    {
+     "word": "choices",
+     "start": 67.05,
+     "end": 67.37
+    },
+    {
+     "word": "needs",
+     "start": 67.37,
+     "end": 67.71
+    },
+    {
+     "word": "another",
+     "start": 67.71,
+     "end": 67.95
+    },
+    {
+     "word": "argument.",
+     "start": 67.95,
+     "end": 68.71
+    }
+   ]
+  }
+ ]
+}

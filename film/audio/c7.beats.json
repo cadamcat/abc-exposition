@@ -1,0 +1,713 @@
+{
+ "chapter": "c7",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c7.wav",
+ "duration": 49.18,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.82,
+   "where": "chapter start",
+   "reason": [
+    "chapter title shown 2 s over the first picture, first word 0.25 s later"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c7b1",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 16.88,
+   "holdEnd": 17.26,
+   "text": "A nonzero polynomial of degree at most D cannot have every term of degree at least half of D in each of three directions, x, y and x plus y. It would be divisible by all three linear forms, to more than degree D in total.",
+   "words": [
+    {
+     "word": "A",
+     "start": 2.25,
+     "end": 2.35
+    },
+    {
+     "word": "nonzero",
+     "start": 2.35,
+     "end": 2.77
+    },
+    {
+     "word": "polynomial",
+     "start": 2.77,
+     "end": 3.15
+    },
+    {
+     "word": "of",
+     "start": 3.15,
+     "end": 3.79
+    },
+    {
+     "word": "degree",
+     "start": 3.79,
+     "end": 4.03
+    },
+    {
+     "word": "at",
+     "start": 4.03,
+     "end": 4.37
+    },
+    {
+     "word": "most",
+     "start": 4.37,
+     "end": 4.61
+    },
+    {
+     "word": "D",
+     "start": 4.61,
+     "end": 4.95
+    },
+    {
+     "word": "cannot",
+     "start": 4.95,
+     "end": 5.53
+    },
+    {
+     "word": "have",
+     "start": 5.53,
+     "end": 5.85
+    },
+    {
+     "word": "every",
+     "start": 5.85,
+     "end": 6.11
+    },
+    {
+     "word": "term",
+     "start": 6.11,
+     "end": 6.33
+    },
+    {
+     "word": "of",
+     "start": 6.33,
+     "end": 6.47
+    },
+    {
+     "word": "degree",
+     "start": 6.47,
+     "end": 6.71
+    },
+    {
+     "word": "at",
+     "start": 6.71,
+     "end": 7.05
+    },
+    {
+     "word": "least",
+     "start": 7.05,
+     "end": 7.19
+    },
+    {
+     "word": "half",
+     "start": 7.19,
+     "end": 7.37
+    },
+    {
+     "word": "of",
+     "start": 7.37,
+     "end": 7.61
+    },
+    {
+     "word": "D",
+     "start": 7.61,
+     "end": 7.75
+    },
+    {
+     "word": "in",
+     "start": 7.75,
+     "end": 8.05
+    },
+    {
+     "word": "each",
+     "start": 8.05,
+     "end": 8.23
+    },
+    {
+     "word": "of",
+     "start": 8.23,
+     "end": 8.41
+    },
+    {
+     "word": "three",
+     "start": 8.41,
+     "end": 8.57
+    },
+    {
+     "word": "directions,",
+     "start": 8.57,
+     "end": 9.03
+    },
+    {
+     "word": "x,",
+     "start": 9.35,
+     "end": 9.69
+    },
+    {
+     "word": "y",
+     "start": 9.85,
+     "end": 10.03
+    },
+    {
+     "word": "and",
+     "start": 10.27,
+     "end": 10.47
+    },
+    {
+     "word": "x",
+     "start": 10.47,
+     "end": 10.69
+    },
+    {
+     "word": "plus",
+     "start": 10.69,
+     "end": 11.01
+    },
+    {
+     "word": "y.",
+     "start": 11.01,
+     "end": 11.29
+    },
+    {
+     "word": "It",
+     "start": 12.25,
+     "end": 12.39
+    },
+    {
+     "word": "would",
+     "start": 12.39,
+     "end": 12.53
+    },
+    {
+     "word": "be",
+     "start": 12.53,
+     "end": 12.73
+    },
+    {
+     "word": "divisible",
+     "start": 12.73,
+     "end": 13.19
+    },
+    {
+     "word": "by",
+     "start": 13.19,
+     "end": 13.35
+    },
+    {
+     "word": "all",
+     "start": 13.35,
+     "end": 13.53
+    },
+    {
+     "word": "three",
+     "start": 13.53,
+     "end": 13.77
+    },
+    {
+     "word": "linear",
+     "start": 13.77,
+     "end": 14.09
+    },
+    {
+     "word": "forms,",
+     "start": 14.09,
+     "end": 14.55
+    },
+    {
+     "word": "to",
+     "start": 14.55,
+     "end": 15.05
+    },
+    {
+     "word": "more",
+     "start": 15.05,
+     "end": 15.31
+    },
+    {
+     "word": "than",
+     "start": 15.31,
+     "end": 15.51
+    },
+    {
+     "word": "degree",
+     "start": 15.51,
+     "end": 15.71
+    },
+    {
+     "word": "D",
+     "start": 15.71,
+     "end": 16.01
+    },
+    {
+     "word": "in",
+     "start": 16.01,
+     "end": 16.25
+    },
+    {
+     "word": "total.",
+     "start": 16.25,
+     "end": 16.88
+    }
+   ]
+  },
+  {
+   "id": "c7b2",
+   "status": "claim",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 17.26,
+   "end": 27.95,
+   "holdEnd": 28.585,
+   "text": "In Witt coordinates, a direction has many slots in which to spend its degree. The manuscript counts monomials and finds a nonzero polynomial meeting the conditions in all three systems.",
+   "words": [
+    {
+     "word": "In",
+     "start": 17.64,
+     "end": 17.71
+    },
+    {
+     "word": "Witt",
+     "start": 17.71,
+     "end": 17.87
+    },
+    {
+     "word": "coordinates,",
+     "start": 17.87,
+     "end": 18.33
+    },
+    {
+     "word": "a",
+     "start": 18.61,
+     "end": 18.85
+    },
+    {
+     "word": "direction",
+     "start": 18.85,
+     "end": 19.13
+    },
+    {
+     "word": "has",
+     "start": 19.13,
+     "end": 19.37
+    },
+    {
+     "word": "many",
+     "start": 19.37,
+     "end": 19.57
+    },
+    {
+     "word": "slots",
+     "start": 19.57,
+     "end": 19.89
+    },
+    {
+     "word": "in",
+     "start": 19.89,
+     "end": 20.21
+    },
+    {
+     "word": "which",
+     "start": 20.21,
+     "end": 20.37
+    },
+    {
+     "word": "to",
+     "start": 20.37,
+     "end": 20.55
+    },
+    {
+     "word": "spend",
+     "start": 20.55,
+     "end": 20.79
+    },
+    {
+     "word": "its",
+     "start": 20.79,
+     "end": 20.97
+    },
+    {
+     "word": "degree.",
+     "start": 20.97,
+     "end": 21.19
+    },
+    {
+     "word": "The",
+     "start": 22.17,
+     "end": 22.31
+    },
+    {
+     "word": "manuscript",
+     "start": 22.31,
+     "end": 22.65
+    },
+    {
+     "word": "counts",
+     "start": 22.65,
+     "end": 23.03
+    },
+    {
+     "word": "monomials",
+     "start": 23.03,
+     "end": 23.71
+    },
+    {
+     "word": "and",
+     "start": 23.71,
+     "end": 23.89
+    },
+    {
+     "word": "finds",
+     "start": 23.89,
+     "end": 24.21
+    },
+    {
+     "word": "a",
+     "start": 24.21,
+     "end": 24.33
+    },
+    {
+     "word": "nonzero",
+     "start": 24.33,
+     "end": 24.77
+    },
+    {
+     "word": "polynomial",
+     "start": 24.77,
+     "end": 25.17
+    },
+    {
+     "word": "meeting",
+     "start": 25.61,
+     "end": 26.05
+    },
+    {
+     "word": "the",
+     "start": 26.05,
+     "end": 26.23
+    },
+    {
+     "word": "conditions",
+     "start": 26.23,
+     "end": 26.67
+    },
+    {
+     "word": "in",
+     "start": 26.67,
+     "end": 26.89
+    },
+    {
+     "word": "all",
+     "start": 26.89,
+     "end": 27.01
+    },
+    {
+     "word": "three",
+     "start": 27.01,
+     "end": 27.21
+    },
+    {
+     "word": "systems.",
+     "start": 27.21,
+     "end": 27.95
+    }
+   ]
+  },
+  {
+   "id": "c7b3",
+   "status": "claim",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 28.585,
+   "end": 37.13,
+   "holdEnd": 37.525,
+   "text": "In the manuscript's plan, each triple would give three integer matrices, called probes, and at every large prime a polynomial certificate that matches their Witt jets.",
+   "words": [
+    {
+     "word": "In",
+     "start": 29.22,
+     "end": 29.27
+    },
+    {
+     "word": "the",
+     "start": 29.26,
+     "end": 29.34
+    },
+    {
+     "word": "manuscript's",
+     "start": 29.34,
+     "end": 29.84
+    },
+    {
+     "word": "plan,",
+     "start": 29.84,
+     "end": 30.02
+    },
+    {
+     "word": "each",
+     "start": 30.2,
+     "end": 30.44
+    },
+    {
+     "word": "triple",
+     "start": 30.44,
+     "end": 30.72
+    },
+    {
+     "word": "would",
+     "start": 30.72,
+     "end": 30.92
+    },
+    {
+     "word": "give",
+     "start": 30.92,
+     "end": 31.1
+    },
+    {
+     "word": "three",
+     "start": 31.1,
+     "end": 31.3
+    },
+    {
+     "word": "integer",
+     "start": 31.3,
+     "end": 31.6
+    },
+    {
+     "word": "matrices,",
+     "start": 31.6,
+     "end": 31.98
+    },
+    {
+     "word": "called",
+     "start": 32.34,
+     "end": 32.56
+    },
+    {
+     "word": "probes,",
+     "start": 32.56,
+     "end": 33.12
+    },
+    {
+     "word": "and",
+     "start": 33.14,
+     "end": 33.54
+    },
+    {
+     "word": "at",
+     "start": 33.54,
+     "end": 33.64
+    },
+    {
+     "word": "every",
+     "start": 33.64,
+     "end": 33.86
+    },
+    {
+     "word": "large",
+     "start": 33.86,
+     "end": 34.1
+    },
+    {
+     "word": "prime",
+     "start": 34.1,
+     "end": 34.38
+    },
+    {
+     "word": "a",
+     "start": 34.38,
+     "end": 34.68
+    },
+    {
+     "word": "polynomial",
+     "start": 34.68,
+     "end": 34.98
+    },
+    {
+     "word": "certificate",
+     "start": 34.98,
+     "end": 35.44
+    },
+    {
+     "word": "that",
+     "start": 35.44,
+     "end": 35.96
+    },
+    {
+     "word": "matches",
+     "start": 35.96,
+     "end": 36.26
+    },
+    {
+     "word": "their",
+     "start": 36.26,
+     "end": 36.48
+    },
+    {
+     "word": "Witt",
+     "start": 36.48,
+     "end": 36.59
+    },
+    {
+     "word": "jets.",
+     "start": 36.59,
+     "end": 37.13
+    }
+   ]
+  },
+  {
+   "id": "c7b4",
+   "status": "claim",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 37.525,
+   "end": 48.47,
+   "holdEnd": 49.18,
+   "text": "Theorem 2.1 asserts that these conditions are incompatible, under its size and spacing hypotheses. Its proof compares tensors at all places, over a totally imaginary number field.",
+   "words": [
+    {
+     "word": "Theorem",
+     "start": 37.92,
+     "end": 38.1
+    },
+    {
+     "word": "2.1",
+     "start": 38.1,
+     "end": 38.7
+    },
+    {
+     "word": "asserts",
+     "start": 38.7,
+     "end": 39.24
+    },
+    {
+     "word": "that",
+     "start": 39.24,
+     "end": 39.32
+    },
+    {
+     "word": "these",
+     "start": 39.32,
+     "end": 39.48
+    },
+    {
+     "word": "conditions",
+     "start": 39.48,
+     "end": 39.82
+    },
+    {
+     "word": "are",
+     "start": 39.82,
+     "end": 40.12
+    },
+    {
+     "word": "incompatible,",
+     "start": 40.12,
+     "end": 40.78
+    },
+    {
+     "word": "under",
+     "start": 40.78,
+     "end": 41.24
+    },
+    {
+     "word": "its",
+     "start": 41.24,
+     "end": 41.44
+    },
+    {
+     "word": "size",
+     "start": 41.44,
+     "end": 41.72
+    },
+    {
+     "word": "and",
+     "start": 41.72,
+     "end": 41.88
+    },
+    {
+     "word": "spacing",
+     "start": 41.88,
+     "end": 42.12
+    },
+    {
+     "word": "hypotheses.",
+     "start": 42.12,
+     "end": 42.7
+    },
+    {
+     "word": "Its",
+     "start": 44.0,
+     "end": 44.22
+    },
+    {
+     "word": "proof",
+     "start": 44.22,
+     "end": 44.5
+    },
+    {
+     "word": "compares",
+     "start": 44.5,
+     "end": 44.84
+    },
+    {
+     "word": "tensors",
+     "start": 44.84,
+     "end": 45.4
+    },
+    {
+     "word": "at",
+     "start": 45.4,
+     "end": 45.52
+    },
+    {
+     "word": "all",
+     "start": 45.52,
+     "end": 45.7
+    },
+    {
+     "word": "places,",
+     "start": 45.7,
+     "end": 46.08
+    },
+    {
+     "word": "over",
+     "start": 46.08,
+     "end": 46.72
+    },
+    {
+     "word": "a",
+     "start": 46.72,
+     "end": 46.88
+    },
+    {
+     "word": "totally",
+     "start": 46.88,
+     "end": 47.1
+    },
+    {
+     "word": "imaginary",
+     "start": 47.1,
+     "end": 47.42
+    },
+    {
+     "word": "number",
+     "start": 47.42,
+     "end": 48.0
+    },
+    {
+     "word": "field.",
+     "start": 48.0,
+     "end": 48.47
+    }
+   ]
+  }
+ ]
+}

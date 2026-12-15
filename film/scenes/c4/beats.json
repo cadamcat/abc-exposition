@@ -1,0 +1,693 @@
+{
+ "chapter": "c4",
+ "voice": "built-in voice, exaggeration 0.35, cfg_weight 0.4",
+ "model": "chatterbox (Resemble AI)",
+ "speed": null,
+ "audio": "c4.wav",
+ "duration": 51.47,
+ "inserted": [
+  {
+   "at": 0.0,
+   "seconds": 1.59,
+   "where": "chapter start",
+   "reason": [
+    "chapter title shown 2 s over the first picture, first word 0.25 s later"
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "id": "c4b1",
+   "status": "classical",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 2.25,
+   "end": 12.35,
+   "holdEnd": 12.75,
+   "text": "For polynomials, the Mason–Stothers theorem is the analogue: degree replaces the logarithm of c, and the number of distinct roots replaces the logarithm of the radical.",
+   "words": [
+    {
+     "word": "For",
+     "start": 2.25,
+     "end": 2.56
+    },
+    {
+     "word": "polynomials,",
+     "start": 2.56,
+     "end": 3.42
+    },
+    {
+     "word": "the",
+     "start": 3.5,
+     "end": 3.72
+    },
+    {
+     "word": "Mason–Stothers",
+     "start": 3.72,
+     "end": 4.4
+    },
+    {
+     "word": "theorem",
+     "start": 4.4,
+     "end": 4.78
+    },
+    {
+     "word": "is",
+     "start": 4.78,
+     "end": 5.08
+    },
+    {
+     "word": "the",
+     "start": 5.08,
+     "end": 5.22
+    },
+    {
+     "word": "analogue:",
+     "start": 5.22,
+     "end": 5.5
+    },
+    {
+     "word": "degree",
+     "start": 6.46,
+     "end": 6.82
+    },
+    {
+     "word": "replaces",
+     "start": 6.82,
+     "end": 7.18
+    },
+    {
+     "word": "the",
+     "start": 7.18,
+     "end": 7.56
+    },
+    {
+     "word": "logarithm",
+     "start": 7.56,
+     "end": 8.08
+    },
+    {
+     "word": "of",
+     "start": 8.08,
+     "end": 8.26
+    },
+    {
+     "word": "c,",
+     "start": 8.26,
+     "end": 8.34
+    },
+    {
+     "word": "and",
+     "start": 8.64,
+     "end": 9.22
+    },
+    {
+     "word": "the",
+     "start": 9.22,
+     "end": 9.28
+    },
+    {
+     "word": "number",
+     "start": 9.28,
+     "end": 9.52
+    },
+    {
+     "word": "of",
+     "start": 9.52,
+     "end": 9.68
+    },
+    {
+     "word": "distinct",
+     "start": 9.68,
+     "end": 9.96
+    },
+    {
+     "word": "roots",
+     "start": 9.96,
+     "end": 10.3
+    },
+    {
+     "word": "replaces",
+     "start": 10.3,
+     "end": 10.74
+    },
+    {
+     "word": "the",
+     "start": 10.74,
+     "end": 11.04
+    },
+    {
+     "word": "logarithm",
+     "start": 11.04,
+     "end": 11.52
+    },
+    {
+     "word": "of",
+     "start": 11.52,
+     "end": 11.66
+    },
+    {
+     "word": "the",
+     "start": 11.66,
+     "end": 11.76
+    },
+    {
+     "word": "radical.",
+     "start": 11.76,
+     "end": 12.35
+    }
+   ]
+  },
+  {
+   "id": "c4b2",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 12.75,
+   "end": 22.64,
+   "holdEnd": 23.005,
+   "text": "A power bound is strong. Take a primitive Fermat equation over the positive integers: x to the n plus y to the n equals z to the n.",
+   "words": [
+    {
+     "word": "A",
+     "start": 13.15,
+     "end": 13.2
+    },
+    {
+     "word": "power",
+     "start": 13.18,
+     "end": 13.38
+    },
+    {
+     "word": "bound",
+     "start": 13.38,
+     "end": 13.64
+    },
+    {
+     "word": "is",
+     "start": 13.64,
+     "end": 13.88
+    },
+    {
+     "word": "strong.",
+     "start": 13.88,
+     "end": 14.16
+    },
+    {
+     "word": "Take",
+     "start": 14.94,
+     "end": 15.26
+    },
+    {
+     "word": "a",
+     "start": 15.26,
+     "end": 15.4
+    },
+    {
+     "word": "primitive",
+     "start": 15.4,
+     "end": 15.74
+    },
+    {
+     "word": "Fermat",
+     "start": 15.74,
+     "end": 16.22
+    },
+    {
+     "word": "equation",
+     "start": 16.22,
+     "end": 16.5
+    },
+    {
+     "word": "over",
+     "start": 16.5,
+     "end": 17.0
+    },
+    {
+     "word": "the",
+     "start": 17.0,
+     "end": 17.18
+    },
+    {
+     "word": "positive",
+     "start": 17.18,
+     "end": 17.44
+    },
+    {
+     "word": "integers:",
+     "start": 17.44,
+     "end": 17.98
+    },
+    {
+     "word": "x",
+     "start": 19.2,
+     "end": 19.52
+    },
+    {
+     "word": "to",
+     "start": 19.52,
+     "end": 19.66
+    },
+    {
+     "word": "the",
+     "start": 19.66,
+     "end": 19.74
+    },
+    {
+     "word": "n",
+     "start": 19.74,
+     "end": 19.88
+    },
+    {
+     "word": "plus",
+     "start": 19.88,
+     "end": 20.16
+    },
+    {
+     "word": "y",
+     "start": 20.16,
+     "end": 20.44
+    },
+    {
+     "word": "to",
+     "start": 20.44,
+     "end": 20.84
+    },
+    {
+     "word": "the",
+     "start": 20.84,
+     "end": 20.92
+    },
+    {
+     "word": "n",
+     "start": 20.92,
+     "end": 21.12
+    },
+    {
+     "word": "equals",
+     "start": 21.12,
+     "end": 21.44
+    },
+    {
+     "word": "z",
+     "start": 21.44,
+     "end": 21.78
+    },
+    {
+     "word": "to",
+     "start": 21.78,
+     "end": 22.06
+    },
+    {
+     "word": "the",
+     "start": 22.06,
+     "end": 22.16
+    },
+    {
+     "word": "n.",
+     "start": 22.16,
+     "end": 22.64
+    }
+   ]
+  },
+  {
+   "id": "c4b3",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.1",
+   "start": 23.005,
+   "end": 38.32,
+   "holdEnd": 38.96,
+   "text": "The radical of the product divides x y z, which is at most z cubed. For a fixed ε, abc would keep z to the power n minus 3 times 1 plus ε below a constant. As z is at least 2, all large n are excluded.",
+   "words": [
+    {
+     "word": "The",
+     "start": 23.37,
+     "end": 23.42
+    },
+    {
+     "word": "radical",
+     "start": 23.38,
+     "end": 23.66
+    },
+    {
+     "word": "of",
+     "start": 23.66,
+     "end": 23.92
+    },
+    {
+     "word": "the",
+     "start": 23.92,
+     "end": 23.96
+    },
+    {
+     "word": "product",
+     "start": 23.96,
+     "end": 24.32
+    },
+    {
+     "word": "divides",
+     "start": 24.32,
+     "end": 24.68
+    },
+    {
+     "word": "x",
+     "start": 24.68,
+     "end": 25.06
+    },
+    {
+     "word": "y",
+     "start": 25.18,
+     "end": 25.3
+    },
+    {
+     "word": "z,",
+     "start": 25.3,
+     "end": 25.5
+    },
+    {
+     "word": "which",
+     "start": 25.64,
+     "end": 25.98
+    },
+    {
+     "word": "is",
+     "start": 25.98,
+     "end": 26.12
+    },
+    {
+     "word": "at",
+     "start": 26.12,
+     "end": 26.24
+    },
+    {
+     "word": "most",
+     "start": 26.24,
+     "end": 26.48
+    },
+    {
+     "word": "z",
+     "start": 26.48,
+     "end": 26.72
+    },
+    {
+     "word": "cubed.",
+     "start": 26.72,
+     "end": 27.16
+    },
+    {
+     "word": "For",
+     "start": 27.76,
+     "end": 28.02
+    },
+    {
+     "word": "a",
+     "start": 28.02,
+     "end": 28.12
+    },
+    {
+     "word": "fixed",
+     "start": 28.12,
+     "end": 28.36
+    },
+    {
+     "word": "ε,",
+     "start": 28.36,
+     "end": 28.66
+    },
+    {
+     "word": "abc",
+     "start": 29.02,
+     "end": 29.7
+    },
+    {
+     "word": "would",
+     "start": 29.7,
+     "end": 29.92
+    },
+    {
+     "word": "keep",
+     "start": 29.92,
+     "end": 30.16
+    },
+    {
+     "word": "z",
+     "start": 30.16,
+     "end": 30.36
+    },
+    {
+     "word": "to",
+     "start": 30.36,
+     "end": 30.56
+    },
+    {
+     "word": "the",
+     "start": 30.56,
+     "end": 30.66
+    },
+    {
+     "word": "power",
+     "start": 30.66,
+     "end": 30.9
+    },
+    {
+     "word": "n",
+     "start": 30.9,
+     "end": 31.2
+    },
+    {
+     "word": "minus",
+     "start": 31.2,
+     "end": 31.46
+    },
+    {
+     "word": "3",
+     "start": 31.46,
+     "end": 31.76
+    },
+    {
+     "word": "times",
+     "start": 31.76,
+     "end": 31.96
+    },
+    {
+     "word": "1",
+     "start": 31.96,
+     "end": 32.24
+    },
+    {
+     "word": "plus",
+     "start": 32.24,
+     "end": 32.52
+    },
+    {
+     "word": "ε",
+     "start": 32.52,
+     "end": 32.84
+    },
+    {
+     "word": "below",
+     "start": 32.84,
+     "end": 33.26
+    },
+    {
+     "word": "a",
+     "start": 33.26,
+     "end": 33.44
+    },
+    {
+     "word": "constant.",
+     "start": 33.44,
+     "end": 33.78
+    },
+    {
+     "word": "As",
+     "start": 34.54,
+     "end": 34.82
+    },
+    {
+     "word": "z",
+     "start": 34.82,
+     "end": 35.08
+    },
+    {
+     "word": "is",
+     "start": 35.08,
+     "end": 35.4
+    },
+    {
+     "word": "at",
+     "start": 35.4,
+     "end": 35.52
+    },
+    {
+     "word": "least",
+     "start": 35.52,
+     "end": 35.72
+    },
+    {
+     "word": "2,",
+     "start": 35.72,
+     "end": 35.96
+    },
+    {
+     "word": "all",
+     "start": 36.22,
+     "end": 36.8
+    },
+    {
+     "word": "large",
+     "start": 36.8,
+     "end": 37.06
+    },
+    {
+     "word": "n",
+     "start": 37.06,
+     "end": 37.32
+    },
+    {
+     "word": "are",
+     "start": 37.32,
+     "end": 37.56
+    },
+    {
+     "word": "excluded.",
+     "start": 37.56,
+     "end": 38.32
+    }
+   ]
+  },
+  {
+   "id": "c4b4",
+   "status": "interp",
+   "hold": "short",
+   "paragraph": "1.2",
+   "start": 38.96,
+   "end": 50.79,
+   "holdEnd": 51.47,
+   "text": "Mochizuki proposed a proof using inter-universal Teichmüller theory. Two mathematicians dispute a step in its argument. The December 2026 manuscript describes an independent approach.",
+   "words": [
+    {
+     "word": "Mochizuki",
+     "start": 39.6,
+     "end": 40.05
+    },
+    {
+     "word": "proposed",
+     "start": 40.05,
+     "end": 40.37
+    },
+    {
+     "word": "a",
+     "start": 40.37,
+     "end": 40.65
+    },
+    {
+     "word": "proof",
+     "start": 40.65,
+     "end": 40.85
+    },
+    {
+     "word": "using",
+     "start": 40.85,
+     "end": 41.19
+    },
+    {
+     "word": "inter-universal",
+     "start": 41.19,
+     "end": 42.23
+    },
+    {
+     "word": "Teichmüller",
+     "start": 42.23,
+     "end": 42.73
+    },
+    {
+     "word": "theory.",
+     "start": 42.73,
+     "end": 42.95
+    },
+    {
+     "word": "Two",
+     "start": 43.83,
+     "end": 44.11
+    },
+    {
+     "word": "mathematicians",
+     "start": 44.11,
+     "end": 44.85
+    },
+    {
+     "word": "dispute",
+     "start": 44.85,
+     "end": 45.23
+    },
+    {
+     "word": "a",
+     "start": 45.23,
+     "end": 45.39
+    },
+    {
+     "word": "step",
+     "start": 45.39,
+     "end": 45.57
+    },
+    {
+     "word": "in",
+     "start": 45.57,
+     "end": 45.71
+    },
+    {
+     "word": "its",
+     "start": 45.71,
+     "end": 45.81
+    },
+    {
+     "word": "argument.",
+     "start": 45.81,
+     "end": 46.09
+    },
+    {
+     "word": "The",
+     "start": 46.89,
+     "end": 47.13
+    },
+    {
+     "word": "December",
+     "start": 47.13,
+     "end": 47.43
+    },
+    {
+     "word": "2026",
+     "start": 47.43,
+     "end": 48.19
+    },
+    {
+     "word": "manuscript",
+     "start": 48.19,
+     "end": 48.61
+    },
+    {
+     "word": "describes",
+     "start": 48.61,
+     "end": 49.17
+    },
+    {
+     "word": "an",
+     "start": 49.17,
+     "end": 49.55
+    },
+    {
+     "word": "independent",
+     "start": 49.55,
+     "end": 49.87
+    },
+    {
+     "word": "approach.",
+     "start": 49.87,
+     "end": 50.79
+    }
+   ]
+  }
+ ]
+}

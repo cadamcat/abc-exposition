@@ -1,0 +1,52 @@
+{
+ "sample_rate": 24000,
+ "channels": 1,
+ "bits": 16,
+ "chapters": [
+  {
+   "chapter": "c1",
+   "samples": 702480,
+   "sha256": "b26f90890213984da72e5ce1e05ff29b14fc7a68c330257a1db091d8cdfdf970"
+  },
+  {
+   "chapter": "c2",
+   "samples": 1316640,
+   "sha256": "283be0419c6949ad0fc4584b705b916efb1556b381cba73af9100ab675db648a"
+  },
+  {
+   "chapter": "c3",
+   "samples": 1018560,
+   "sha256": "ae1b234b8c091d953955275a6f34a8b78fb70ce93c7a52a12b4a3dd99175ed37"
+  },
+  {
+   "chapter": "c4",
+   "samples": 1235280,
+   "sha256": "aa8638a054e14fb7cacec2ff9e3bba90c2a1edbfe2915d18405cdc0e21015587"
+  },
+  {
+   "chapter": "c5",
+   "samples": 1630800,
+   "sha256": "c402c0851f4762a31924cb34f64563ff6397f7ed99d25a9eba7867abdfb747ae"
+  },
+  {
+   "chapter": "c6",
+   "samples": 1664400,
+   "sha256": "eb57cc32727bbbf4cd2237b21ad8fd94bcde868372e731857d4db2ab179aa221"
+  },
+  {
+   "chapter": "c7",
+   "samples": 1180320,
+   "sha256": "b2309a30b8ad18bb5fd53aa0a764332ee573abc037e09e1b9dddbb19a6b5682d"
+  },
+  {
+   "chapter": "c8",
+   "samples": 1100640,
+   "sha256": "0fedddea15cba90a51f84aadfc7776cea3280b85206065179d2f9886532bf53c"
+  },
+  {
+   "chapter": "c9",
+   "samples": 1439520,
+   "sha256": "b49f3754e61ea2c9daea651d34d4d581246ae95b7f2600933082854d9349ed65"
+  }
+ ]
+}

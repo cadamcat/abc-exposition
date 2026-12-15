@@ -1,0 +1,20 @@
+/* Greek letters (ε, η) in the studio's sans face. The studio's lib/fonts.css loads the Latin subsets of
+   "Source Sans 3"; the subtitles use ε and η, so this adds the Greek subset of the
+   same installed package (@fontsource/source-sans-3), weights 400 and 600, with the package's own
+   unicode-range. No new family: the face stays the --font-sans token. Paths relative to this file (abc/), through the scenes/node_modules link. */
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-400-normal.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url("../node_modules/@fontsource/source-sans-3/files/source-sans-3-greek-600-normal.woff2") format("woff2");
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}

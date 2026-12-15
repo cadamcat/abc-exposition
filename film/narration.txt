@@ -1,0 +1,35 @@
+Three numbers
+
+3 plus 125 is 128. The three numbers are positive, and no two of them share a prime factor. Their product is built from the primes 2, 3 and 5, so its radical, the product of those distinct primes, is 30. Yet the sum, 128, is larger. The abc conjecture, formulated by Masser and Oesterlé in 1985, asks how much larger c can be than the radical of abc, when a plus b equals c and a and b share no prime.
+
+Radical and quality
+
+Each prime counts once: 72 is 2 cubed times 3 squared, so its radical is 6. To compare triples of different sizes, take logarithms. The quality q is the logarithm of c, divided by the logarithm of the radical of abc. Here is every such triple with c up to 20,000, by the size of c and its quality. Above the line q equals 1, c exceeds the radical. The celebrated example 2 plus 109 times 3 to the power 10 equals 23 to the power 5. Its radical is 15,042, and its quality is about 1.630. The conjecture allows such high qualities for individual triples. It says that for each fixed ε above 0, only finitely many triples have quality above 1 plus ε.
+
+The conjecture
+
+In multiplier form: for every real ε above 0, there is a constant K with c less than K times the radical of abc to the power 1 plus ε, for every such triple. The constant need not be effective. The exponent 1 itself fails, even with a fixed multiplier. Take a equal to 1, c equal to 3 to the power 2 to the j, and b equal to c minus 1. Repeated squaring shows that 2 to the j plus 2 divides b. So c over the radical is at least 2 to the j plus 1, over 3, which grows without bound. The extra power ε is essential.
+
+Why it matters
+
+For polynomials, the Mason–Stothers theorem is the analogue: degree replaces the logarithm of c, and the number of distinct roots replaces the logarithm of the radical. A power bound is strong. Take a primitive Fermat equation over the positive integers: x to the n plus y to the n equals z to the n. The radical of the product divides x y z, which is at most z cubed. For a fixed ε, abc would keep z to the power n minus 3 times 1 plus ε below a constant. As z is at least 2, all large n are excluded. Mochizuki proposed a proof using inter-universal Teichmüller theory. Two mathematicians dispute a step in its argument. The December 2026 manuscript describes an independent approach.
+
+The claim and the statements
+
+OpenAI's manuscript is dated December 11, 2026. It was released with the Lean source the next day. Independent refereeing remains pending. Its Theorem A bounds c by the larger of a cutoff, a tower of six 2s topped by 10 to the 15 times N, and the radical of abc to the power 1 plus ε, where N is 1 plus the ceiling of 1 over ε. Above the cutoff, the multiplier is 1. And since the radical and the cutoff are at least 1, the cutoff plus 1 works as MathDB's constant K. Clause by clause, the Lean statement matches MathDB: real ε above 0, positive a, b and c, coprime, a plus b equals c, the radical to the power 1 plus ε below c, and a finite set. Coprimality is stated on the set of a, b and c. In a positive sum this means that a and b share no prime, and it allows 1 plus 1 equals 2. Two variants, the multiplier and the quality forms, are each equivalent to MathDB's statement, on our reading of the source.
+
+Heights and a deficit
+
+The proof measures each triple by H, the logarithm of c, and R, the logarithm of the radical. If c is at least the radical to the power 1 plus ε, then R is at most 1 minus η, times H, with η equal to ε over 1 plus ε. That is a fixed proportional deficit in R. The manuscript's Proposition 4.1 forbids a long enough list of such triples at sufficiently separated heights. So the exceptional heights are bounded, and finitely many triples go into one multiplier. Why should a deficit help? For a nonzero rational number, the product formula says that its logarithmic sizes, at infinity and at every prime, add up to 0. Imagine one integer of size at most half of H plus log a, divisible by half of the excess prime powers in a, b and c. For 2 plus 109 times 3 to the power 10, its total would be at most about minus 3. The product formula forbids that. In the actual construction, the bound comes from choosing the smallest of three matrices at each place. Comparing those choices needs another argument.
+
+The obstruction
+
+A nonzero polynomial of degree at most D cannot have every term of degree at least half of D in each of three directions, x, y and x plus y. It would be divisible by all three linear forms, to more than degree D in total. In Witt coordinates, a direction has many slots in which to spend its degree. The manuscript counts monomials and finds a nonzero polynomial meeting the conditions in all three systems. In the manuscript's plan, each triple would give three integer matrices, called probes, and at every large prime a polynomial certificate that matches their Witt jets. Theorem 2.1 asserts that these conditions are incompatible, under its size and spacing hypotheses. Its proof compares tensors at all places, over a totally imaginary number field.
+
+The least multiplier
+
+For the weak inequality, measure each triple by its ratio: c over the radical to the power 1 plus ε. The triple 1, 1, 2 has ratio 2 to the minus ε. Theorem A, applied at half of ε, keeps every triple with c beyond a bound B below that ratio. So the largest ratio occurs among the triples with c at most B. For ε equal to u over v, the ratios raised to the power v are fractions of integers, compared exactly by cross multiplication. The cutoff makes this an exhaustive search that terminates, with a bound far beyond a practical computation. The manuscript attributes this explicit cutoff to a companion manuscript on Vojta's conjecture.
+
+What the Lean source checks
+
+In the pinned Lean source, the three statements have proof bodies. The multiplier form applies a rational reduction to a finite obstruction; the other two forms follow from it. Comparator is the acceptance check. It compares the solution with a challenge file of statement templates under the same theorem names, and permits only three axioms. We read the statements and proof bodies; we have not yet rebuilt the development or run Comparator. Independent refereeing of the manuscripts remains pending. The effective statements have their own configuration. Their least-multiplier results take a logarithmic bound as a hypothesis, and the effective solution supplies it. So abc now has a claimed proof, and a Lean source whose statements match MathDB on our reading. A later version will report our build and check.
