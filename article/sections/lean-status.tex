@@ -1,85 +1,86 @@
 \section{The Lean source and the scope of the release}\label{sec:lean}
 
+This section follows the proof through the Lean source, as we read it at
+commit \texttt{0a7d702b}. Files are again named relative to
+\sourcepath{lean/OAI/NumberTheory/ABC/}.
+
 \subsection{Classical proof declarations}
 
-\LeanProof In \leanfile{Main.lean:46-57}, the uniform inequality applies
+The proof of the uniform inequality applies
 \nolinkurl{Rational.reduction} to \nolinkurl{finite_obstruction}. The
 result supplies $K>0$ with a weak inequality in the proposition
 \texttt{Conjecture}. The wrapper uses $K+1$ to make it strict and
 recovers $\gcd(a,b)=1$ from the set hypothesis as in
-Section~\ref{sec:statements}. The finiteness theorem then applies
+Section~\ref{sec:statements} (\leanfile{Basic.lean:16-19},
+\leanfile{Main.lean:46-57}). The finiteness theorem then applies
 the uniform inequality at $\varepsilon/2$, bounds $c$ on the
 exceptional set, and places the triples in a finite box in $\mathbb N^3$.
 The quality theorem takes a subset of the finiteness theorem's
-exceptions by comparing logarithms.
-\leanfile{Basic.lean:16-19}, \leanfile{Main.lean:63-107}.
+exceptions by comparing logarithms (\leanfile{Main.lean:63-107}).
 
-\Reading The proposition \texttt{FiniteObstruction} excludes
+The proposition \texttt{FiniteObstruction} excludes
 probes on a finite seed with polynomially bounded dimensions at
 arbitrarily large scales and matching certificates at arbitrarily large
 primes. The certificate is a polynomial matrix with a weighted degree
 bound. Its products with the alternatives agree to a specified jet order
 at every label, and its product with the first probe has the identity
-jet at the target.
-\leanfile{Obstruction.lean:32-59}, \leanfile{Certificate.lean:21-36}.
+jet at the target
+(\leanfile{Obstruction.lean:32-59}, \leanfile{Certificate.lean:21-36}).
 
-\LeanProof The body of the rational list reduction chooses a sublist
+The body of the rational list reduction chooses a sublist
 with common digit counts, then selects simultaneous targets and applies
 the obstruction. The subsequent height deduction takes a bound on
 exceptional heights by contradiction and uses its exponential to form
-the multiplier.
-\leanfile{Rational/Assembly.lean:129-159},
-\leanfile{Rational/Deduction.lean:24-67}.
+the multiplier
+(\leanfile{Rational/Assembly.lean:129-159},
+\leanfile{Rational/Deduction.lean:24-67}).
 
-\LeanProof The declaration \nolinkurl{finite_obstruction} applies
+The declaration \nolinkurl{finite_obstruction} itself applies
 \nolinkurl{Assembly.reduction} to \nolinkurl{Cost.no_transport}.
 The assembly combines polarization, decoding and transport.
 \nolinkurl{Cost.NoTransport} rules out decodability at arbitrarily
 large primes for sufficiently tall transport data with the required local
 saving. Its proof body combines a tensor price, a stack bound and a
-price jump at a single label.
-\leanfile{FiniteObstruction.lean:13-17},
+price jump at a single label
+(\leanfile{FiniteObstruction.lean:13-17},
 \leanfile{Assembly/Reduction.lean:24-31},
-\leanfile{Cost/Data.lean:118-131}, \leanfile{Cost/Main.lean:22-35}.
-
-\LeanProof The body of \texttt{price\_first} uses a place-dependent
+\leanfile{Cost/Data.lean:118-131}, \leanfile{Cost/Main.lean:22-35}).
+The body of \texttt{price\_first} uses a place-dependent
 bound for the small probe and a separate comparison for the difference,
-in the role of the upper bound in Section~\ref{sec:ingredients}.
-\leanfile{Cost/MarkedResult.lean:269-298}.
+in the role of the upper bound in Section~\ref{sec:ingredients}
+(\leanfile{Cost/MarkedResult.lean:269-298}).
 
-\Reading This is a correspondence of proof strategies, with different
-technical statements. The source's obstruction accepts any number field
-and reductions to $\mathbb F_p$ expressed as ring homomorphisms. It
-requires only that the alternative row blocks are disjoint from the
-first, uses no full-rank hypothesis there, and uses arbitrarily large
-$T$. The source's rational application takes $K=\mathbb Q$.
+In our reading the Lean source and the manuscript share a proof strategy
+and differ in their technical statements. The source's obstruction
+accepts any number field and reductions to $\mathbb F_p$ expressed as ring
+homomorphisms. It requires only that the alternative row blocks are
+disjoint from the first, uses no full-rank hypothesis there, and uses
+arbitrarily large $T$ (\leanfile{Obstruction.lean:8-24,32-59}). The
+source's rational application takes $K=\mathbb Q$.
 The body of \nolinkurl{HeightPrice.exists_price} adjoins $i$ inside
 the tensor comparison construction and then restricts the result to
-the original field. The paper's Theorem~2.1 starts with a totally
-imaginary field and requires
+the original field (\leanfile{HeightPrice/Close.lean:54-73}). The
+manuscript's Theorem~2.1 starts with a totally imaginary field and requires
 unramified degree-one places, pairwise disjoint row blocks, full column
-rank, and all sufficiently large multiples of $T_0$. The source
-also chooses specific generous parameters.
-\leanfile{Obstruction.lean:8-24,32-59},
-\leanfile{HeightPrice/Close.lean:54-73}.
-\abcsrc{Theorem~2.1}{pp.~9--10}.
+rank, and all sufficiently large multiples of $T_0$
+\abcsrc{Theorem~2.1}{pp.~9--10}. The source also chooses specific generous
+parameters.
 
 \subsection{What the Comparator challenge covers}
 
-\Reading The pinned Comparator configuration is
-\nolinkurl{lean/ComparatorChallenges/ClassicalABC.json:1-16}.
-It names \nolinkurl{ComparatorChallenges.ClassicalABC} as the challenge
-module and \nolinkurl{OAI.NumberTheory.ABC.Main} as the solution module.
 The challenge file supplies statement templates with placeholder bodies.
 The solution file contains proof bodies under the same theorem names.
 Comparator checks the three named results against the challenge and
 uses the configured axiom allowlist \texttt{propext}, \texttt{Quot.sound}
-and \texttt{Classical.choice}. The configuration has no separately
-listed definition checks and disables the optional Nanoda check.
-The allowlist specifies the permitted dependencies for a run.
-\cite[challenge source and configuration]{openai-lean}
+and \texttt{Classical.choice}, which specifies the permitted dependencies
+for a run. The pinned configuration,
+\nolinkurl{lean/ComparatorChallenges/ClassicalABC.json:1-16},
+names \nolinkurl{ComparatorChallenges.ClassicalABC} as the challenge
+module and \nolinkurl{OAI.NumberTheory.ABC.Main} as the solution module.
+It has no separately listed definition checks and disables the optional
+Nanoda check \cite[challenge source and configuration]{openai-lean}.
 
-\Reading To reproduce the check in an isolated checkout of
+To reproduce the check in an isolated checkout of
 \texttt{openai/math}, use commit \texttt{0a7d702b}, Lean
 \texttt{v4.34.1}, and the checked-in dependency manifest, which pins
 Mathlib at \texttt{d13f23b7}. With dependencies available, install
@@ -92,61 +93,61 @@ lake env comparator ComparatorChallenges/ClassicalABC.json
 \end{Command}
 The build prepares the solution. A successful Comparator run is the
 acceptance check against the challenge. Record its exit status and
-reported axiom dependencies.
-\cite[toolchain, manifest and Comparator README]{openai-lean}
+reported axiom dependencies
+\cite[toolchain, manifest and Comparator README]{openai-lean}.
+We have not run these commands ourselves.
 
-\Reading This classical configuration checks the three conclusions
+This classical configuration checks the three conclusions
 in Section~\ref{sec:statements}. The release lists a separate
 \texttt{EffectiveABC.json}, with solution module
 \nolinkurl{OAI.NumberTheory.ABC.Effective.Main}, for the effective
-statements. The latter uses its own logarithmic-height threshold and
-strict search endpoint.
+statements
 \cite[\texttt{lean/docs/383.md}, lines 9--11 and 19--26]{openai-lean}.
-\leanfile{Effective/Statement.lean:28-61}.
+The latter uses its own logarithmic-height threshold and
+strict search endpoint (\leanfile{Effective/Statement.lean:28-61}).
 
-\LeanProof The effective solution supplies \texttt{log\_radical\_bound}
+The effective solution supplies \texttt{log\_radical\_bound}
 by applying the rational deduction to the line nonvanishing and
 one-target declarations. Its body of \texttt{effective\_abc} then
 applies a theorem assembling the results conditional on that bound.
 The upper-tail estimate, least-multiplier theorem and characterization
 of global maximizers in the search all take this logarithmic bound
-as a hypothesis.
-\leanfile{Effective/Main.lean:22-34},
+as a hypothesis
+(\leanfile{Effective/Main.lean:22-34},
 \leanfile{Effective/OptimalMultiplier.lean:117-162},
-\leanfile{Effective/Search.lean:97-105}.
-
-\LeanProof The search represents the $q$th power of the optimum
+\leanfile{Effective/Search.lean:97-105}).
+The search represents the $q$th power of the optimum
 for $\delta=p/q$ by a pair of integers and returns
 $\lfloor 2^n K_\delta\rfloor$ at arbitrary precision $n$.
 The primitive recursion declarations cover the cutoff, list of
-maximizers, rational power and dyadic decoder.
-\leanfile{Effective/Search.lean:110-139},
-\leanfile{Effective/PrimitiveRecursion.lean:98-106,159-178}.
+maximizers, rational power and dyadic decoder
+(\leanfile{Effective/Search.lean:110-139},
+\leanfile{Effective/PrimitiveRecursion.lean:98-106,159-178}).
 
 \subsection{Companion results and attribution}
 
-\Manuscript The Vojta companion's Theorem~C concerns the complement
+The effective $abc$ bound uses the truncated height inequality of the Vojta
+companion and its three-point specialization there. That manuscript also
+claims a Theorem~C, which concerns the complement
 of the geometric exceptional locus. It claims finiteness of rational
 points there for log general type with empty boundary over finitely
 generated fields of characteristic zero, and finiteness of integral
 sections over each specified finitely generated base in the version
-with boundary. The ingredient used for the effective $abc$ bound is
-the truncated height inequality and its three-point specialization in
-that companion.
+with boundary
 \vojtasrc{Theorems~A and C, Corollary~1.1}{pp.~2--4}.
 
-\Reading The $abc$ manuscript cites companion [34] for the adelic
-comparison and [36] for moving tensor indices. Section~10.2 also
+The $abc$ manuscript cites companion~[34] for the adelic
+comparison \adelicsrc{Theorem~A.1}{pp.~6--7} and~[36] for moving tensor
+indices \cite{openai-euclidean}. Its Section~10.2 also
 traces the use of quadratic weights to separate a shared leg to
-[37, Proposition 3.1].
+[37, Proposition 3.1] \cite{openai-mm},
 \abcsrc{\S\S1.6, 9.1, 10.1--10.2}{pp.~7, 41--42, 46, 48}.
-\adelicsrc{Theorem~A.1}{pp.~6--7}. \cite{openai-euclidean,openai-mm}
 
-\Reading OpenAI authored the manuscripts and Lean formalization. This exposition
+OpenAI authored the manuscripts and Lean formalization. This exposition
 contributes the comparison of the three statements, the organization of
 the proof and its dependencies in Figures~\ref{fig:proof-dependencies}
-and~\ref{fig:placement}, the explanations of the endgame and finite search, and the comparison
-between the manuscript and Lean implementation. The three Lean
-signatures are reproduced from source modified from the work of
-The Formal Conjectures Authors, copyright 2025, under Apache License 2.0.
-\cite[header of \texttt{ClassicalABC.lean}]{openai-lean}
+and~\ref{fig:placement}, the explanations of the endgame and finite search,
+and the comparison between the manuscript and Lean implementation. The
+three Lean signatures are reproduced from source modified from the work of
+The Formal Conjectures Authors, copyright 2025, under Apache License 2.0
+\cite[header of \texttt{ClassicalABC.lean}]{openai-lean}.

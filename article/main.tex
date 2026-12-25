@@ -31,22 +31,19 @@
 \setlength{\emergencystretch}{2em}
 \newcommand{\rad}{\operatorname{rad}}
 \newcommand{\tow}{\operatorname{tow}}
-\newcommand{\Classical}{\textit{Classical.}\enspace}
-\newcommand{\LeanProof}{\textit{Proved in the Lean source.}\enspace}
-\newcommand{\Manuscript}{\textit{Manuscript claim.}\enspace}
-\newcommand{\Reading}{\textit{Interpretation.}\enspace}
 \newcommand{\sourcepath}[1]{{\footnotesize\nolinkurl{#1}}}
-\newcommand{\abcsrc}[2]{\cite[{#1}]{openai-abc}, #2}
-\newcommand{\adelicsrc}[2]{\cite[{#1}]{openai-adelic}, #2}
-\newcommand{\vojtasrc}[2]{\cite[{#1}]{openai-vojta}, #2}
-\newcommand{\leanfile}[1]{\sourcepath{lean/OAI/NumberTheory/ABC/#1}}
+\newcommand{\abcsrc}[2]{\cite[{#1, #2}]{openai-abc}}
+\newcommand{\adelicsrc}[2]{\cite[{#1, #2}]{openai-adelic}}
+\newcommand{\vojtasrc}[2]{\cite[{#1, #2}]{openai-vojta}}
+% files under lean/OAI/NumberTheory/ABC/, as said where they are first cited
+\newcommand{\leanfile}[1]{\sourcepath{#1}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
 \DefineVerbatimEnvironment{Command}{Verbatim}{fontsize=\small,frame=single,samepage=true}
 \newcommand{\leansig}[1]{\VerbatimInput[fontsize=\footnotesize,frame=single,breaklines=true,samepage=true]{generated/#1.lean}}
 
 \title{The \texorpdfstring{$abc$}{abc} conjecture in OpenAI's manuscript and Lean source}
 \author{Yao Xu}
-\date{Version 1.0, 13 December 2026}
+\date{Version 1.2, 25 December 2026}
 
 \begin{document}
 \maketitle

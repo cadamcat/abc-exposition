@@ -1,52 +1,105 @@
 \section{Proof overview}\label{sec:overview}
 
-\Reading Two logarithms measure different aspects of the same triple:
+\subsection{The idea in plain words}\label{sec:idea}
+
+If the conjecture fails for some $\varepsilon$, there are triples with
+arbitrarily large $c$ for which $\log\rad(abc)$ falls short of $\log c$ by a
+fixed proportion. Such a triple has many repeated prime factors, and the
+manuscript turns the repetition into a saving. From each triple with
+$a\le b$ it builds three integer matrices, one for each of $a,b,c$. On a
+common scale, the entries of each matrix are divisible by nearly half of the
+repeated prime powers in its own term, and the matrix for $a$ also obeys a
+smaller size bound. Once $c$ is large, no single nonzero integer could have
+all these properties, because it is at least as large as any of its
+divisors. The manuscript explains why three matrices can: the saving appears
+only when the smallest of the three is chosen separately at each prime and
+at infinity. A nonzero row common to all three would make this impossible,
+but their rows can be very different. What ties them together is a
+polynomial identity. Modulo each of infinitely many primes, a matrix of
+polynomials makes its products with the three agree to high order at every
+triple of a list, and it recovers the identity matrix at one chosen triple,
+the target \abcsrc{\S1.6, \S2 opening, \S4 opening}{pp.~4--5, 8--9, 17}.
+
+The contradiction comes from the length of the list. The manuscript explains
+it as follows. Measure these data by a numerical functional on tensors, and
+add the triples one at a time. The total increase has a bound that does not
+depend on the number of triples, so in a long enough list some step adds
+almost nothing, and the triple added there is the target. Its data are then inserted in each of $m$ possible positions among copies of
+the data that came before. Because that step adds so little and the target
+has its saving, the result exceeds $m$ copies of the earlier data by at most
+a constant independent of $m$. This is where the heights must be well
+separated: the earlier triples, even repeated, must cost little compared with
+the saving at the target. The polynomial identity, however, can test which
+position holds the target, and this gives a gain proportional to $\log m$.
+With $m$ chosen large enough, the gain exceeds the constant even after errors
+are counted \abcsrc{\S1.6, ``Detecting a distinguished position''}{pp.~7--8}. In our reading, the deficit has to be
+proportional to $\log c$ because the construction loses small multiples of
+$\log c$, which the saving must survive \abcsrc{\S1.6, ``An arithmetic saving''}{p.~5}.
+
+An argument about long lists cannot say where the last bad triple lies. The
+manuscript notes that a single exception, however large, does not supply a
+separated sequence \abcsrc{\S\S1.3, 13.1}{pp.~3, 58}. For an explicit
+threshold one must start from a single triple beyond it. The target is then
+prescribed, and there is nothing earlier to compare it with. The second
+route builds two integer matrices from that triple and, at each of many
+auxiliary primes, approximates their difference modulo a high power of the
+prime by a matrix with small entries. In the manuscript's explanation, these
+approximations take the place of the other triples in the comparison
+\abcsrc{\S\S1, 13.2}{pp.~1, 59}.
+
+\subsection{The argument in outline}
+
+Two logarithms measure different aspects of the same triple:
 $H=\log c$ measures its size and $R=\log\rad(abc)$ measures its distinct
 primes. For $\eta=\varepsilon/(1+\varepsilon)$, the inequality
 $R\le(1-\eta)H$ is exactly $c\ge\rad(abc)^{1+\varepsilon}$. The
 manuscript's direct argument treats this as a fixed proportional deficit in
 $R$. An unbounded set of such heights supplies any prescribed finite
 number of triples, with a large first height and large multiplicative gaps
-between successive logarithmic heights.
+between successive logarithmic heights
 \abcsrc{\S\S1.6, 4.1}{pp.~4--5, 18}.
 
-\Manuscript Proposition~4.1 forbids a sufficiently long list of such
-triples at sufficiently separated heights. Each triple would give three
-integral matrices, called \emph{probes}, and the ability to match their
-Witt jets modulo arbitrarily large primes. The matrices have a negative
-weighted sum of the placewise minimum log norms. At every such prime one
-polynomial certificate must simultaneously kill the differences of the
-probes on the jets at every label and return the identity on the first
-probe at a chosen target. Theorem~2.1 asserts that these conditions are
-incompatible under its size and spacing hypotheses. It uses adelic
-comparison over a totally imaginary field. The rational application
-therefore uses $\mathbb Q(i)$. The local degree weights over each
-rational place sum to one, so this extension preserves the normalized
-norm estimates on the rational probes.
+The direct proof rests on the manuscript's Proposition~4.1, which forbids a
+sufficiently long list of such triples at sufficiently separated heights.
+Each triple would give three integral matrices, called \emph{probes}, and
+the ability to match their Witt jets modulo arbitrarily large primes. The
+matrices have a negative weighted sum of the placewise minimum log norms.
+At every such prime one polynomial certificate must simultaneously kill the
+differences of the probes on the jets at every label and return the
+identity on the first probe at a chosen target. The manuscript's
+Theorem~2.1 asserts that these conditions are incompatible under its size
+and spacing hypotheses. It uses adelic comparison over a totally imaginary
+field, so the rational application works over $\mathbb Q(i)$. The local
+degree weights over each rational place sum to one, and this extension
+therefore preserves the normalized norm estimates on the rational probes
 \abcsrc{Theorem~2.1, Proposition~4.1}{pp.~9--10, 17--19, 41--42}.
 
-\Reading Given Proposition~4.1, the list construction bounds the
+Given Proposition~4.1, the list construction bounds the
 exceptional heights. The finitely many triples at bounded height can
-then be absorbed into one multiplier for the classical bound. \abcsrc{\S4.1}{p.~18}.
+then be absorbed into one multiplier for the classical bound
+\abcsrc{\S4.1}{p.~18}.
 
-\Manuscript The contradiction also bounds the number of dyadic ranges of
+The same contradiction bounds the number of dyadic ranges of
 $H/\log 2$ that contain an exceptional triple. For
 $I_j=[2^{2^j},2^{2^{j+1}})$ in the $c$ variable, sufficiently separated
 indices $j$ force the required separation of heights. Grouping indices
 modulo a suitable step allows at most $M-1$ large exceptional indices in
 each residue class when $M$ triples would make a forbidden list.
-Theorem~D gives the bound $\exp(\exp(\exp(10^{12}/\eta)))$ on the number of
-exceptional indices. This is a count. A single far-out exception is
-consistent with such a count.
+The manuscript's Theorem~D bounds the number of exceptional indices by
+$\exp(\exp(\exp(10^{12}/\eta)))$. This is a count. A single far-out
+exception is consistent with such a count
 \abcsrc{Theorem~D, \S13.1}{pp.~3, 58}.
 
-\Manuscript Theorem~A's threshold uses a prescribed target and replaces
-the earlier triples by auxiliary blocks obtained from congruences at
-many primes. The manuscript attributes that numerical step to
-companion~[35, Appendix A, Theorem A.1]. The cutoff leading to the
-optimum is a consequence of that prescribed-target argument.
-\abcsrc{Theorem~A, \S13.2}{pp.~1, 59--60}.
+The explicit threshold comes from the second route. Theorem~A uses a
+prescribed target and replaces the earlier triples by auxiliary blocks
+obtained from congruences at many primes. The manuscript attributes that
+numerical step to its companion on Vojta's conjecture, cited there as~[35].
+The cutoff leading to the optimum is a consequence of that
+prescribed-target argument
+\abcsrc{Theorem~A, \S13.2}{pp.~1, 59--60},
 \vojtasrc{Appendix~A, Theorem~A.1}{pp.~96, 99--100}.
+Figure~\ref{fig:proof-dependencies} shows how the two routes share their
+estimates.
 
 \input{figures/proof-dependencies}
 \FloatBarrier

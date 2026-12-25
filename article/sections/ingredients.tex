@@ -2,13 +2,13 @@
 
 \subsection{The gain in local norms}
 
-\Classical For a nonzero rational number $u$ the product formula says
+For a nonzero rational number $u$ the product formula says
 $\sum_v\log|u|_v=0$, with the ordinary absolute value at infinity and
 $|p|_p=p^{-1}$. In the standard number-field normalization the sum is
-weighted by local degrees divided by the global degree.
-\cite[Chapter~1]{bombieri-gubler}
+weighted by local degrees divided by the global degree
+\cite[Chapter~1]{bombieri-gubler}.
 
-\Reading Imagine one nonzero integer that has normalized archimedean
+To see where the saving comes from, imagine one nonzero integer that has normalized archimedean
 log size at most $(H+\log a)/2$ and is divisible, on the same scale, by half
 the excess prime powers of each of $a,b,c$. For $a\le b$ the sum of those
 excess logarithms is $\log a+\log b+\log c-R$. The total normalized log
@@ -21,10 +21,10 @@ The small summand cancels, including when $a=1$. A fixed radical deficit
 at large $H$ would make the sum negative. In the actual construction the
 bound is obtained by choosing the smallest of three matrices at each
 place. The product formula applies to each fixed nonzero entry
-separately, so comparing the choices requires another argument.
+separately, so comparing the choices requires another argument
 \abcsrc{\S1.6, \S2 opening, \S4.3}{pp.~5, 8--9, 19--20}.
 
-\Manuscript The probes encode the arithmetic through short digit
+In the manuscript the probes encode the arithmetic through short digit
 coordinates. For $x\in\{a,b,c\}$, factor $x=\prod_{e=1}^E G_{x,e}^{\,e}$
 by dividing prime exponents by $E$ with remainder. The sum of
 $\log G_{x,e}$ over all $x,e$ lies between $R$ and $R+3H/E$. In base
@@ -41,31 +41,32 @@ large parameters, the manuscript obtains
 $\sum_v n_v\min_x\log\|S_{i,x}\|_v\le-\eta T H_i/4$ at label $i$.
 Here $T$ is the auxiliary polynomial scale, $n_v$ are the normalized
 local degrees, and $\|S\|_v=\max_{j,k}|S_{jk}|_v$ uses the absolute
-value at $v$ for each entry.
+value at $v$ for each entry
 \abcsrc{\S\S4.1--4.3, (4.1)--(4.7)}{pp.~9, 17--20}.
 
 \subsection{Two weights on Witt coordinates}
 
-\Classical A $p$-typical Witt vector of length $s$ has $s$ slots.
+A $p$-typical Witt vector of length $s$ has $s$ slots.
 Integral polynomials obtained from the ghost components define its
 addition and multiplication. On $\mathbb F_p$ these vectors form
-$\mathbb Z/p^s\mathbb Z$, with the first slot giving reduction modulo $p$.
-\cite{borger}
+$\mathbb Z/p^s\mathbb Z$, with the first slot giving reduction modulo $p$
+\cite{borger}.
 
-\Reading A nonzero ordinary polynomial of degree at most $D>0$ cannot
+Ordinary polynomials would face an obstacle here. A nonzero
+ordinary polynomial of degree at most $D>0$ cannot
 have every term of directional degree at least $D/2$ in each of
 $X$, $Y$, and $X+Y$, in their respective linear coordinate systems.
 Each requirement would give divisibility by the corresponding linear
 form to order at least $\lceil D/2\rceil$. The three coprime powers
 together have degree greater than $D$. In Witt coordinates, a
 direction has many slots in which to spend its degree. A directional
-degree constraint need not give a large power of any one slot.
-\abcsrc{\S1.6, Lemma~3.2}{pp.~5--6, 13}
+degree constraint need not give a large power of any one slot
+\abcsrc{\S1.6, Lemma~3.2}{pp.~5--6, 13}.
 
-\Manuscript The jet at $z$ is the expansion at $z+\Delta$ using Witt
+The jet at $z$ is the expansion at $z+\Delta$ using Witt
 addition, modulo increment monomials of weight above the chosen order.
 Slot $j$ has degree weight $p^j$ and energy $jp^j$. The second weight
-vanishes on slot zero. Section~3 counts positive-slot monomials by
+vanishes on slot zero. The manuscript's Section~3 counts positive-slot monomials by
 lattice points in a simplex of dimension $2s-2$. In each variable the
 positive-slot degree is typically just below half the total degree
 budget. The space cut out by both budgets is stable under the linear
@@ -73,10 +74,10 @@ Witt coordinate changes. For one coordinate system the entire family
 of coefficient equations for the directional degree and the subsequent
 power substitutions costs at most $\xi\dim V$ on this space $V$.
 Taking $3\xi<1$ leaves a nonzero polynomial meeting the conditions in
-all three systems.
+all three systems
 \abcsrc{\S2.1, Lemmas~2.2 and 3.2, \S3.4}{pp.~9, 11, 13--14, 16--17}.
 
-\Manuscript Write $D=TP$ with $P=p^{s-1}$. On substitution $X=G^e$,
+Next comes the gain in divisibility. Write $D=TP$ with $P=p^{s-1}$. On substitution $X=G^e$,
 homogeneity multiplies the degree in that direction by $e$ and the
 energy bound survives. The heuristic order in the base slot $G_0$ is
 therefore
@@ -89,12 +90,12 @@ The count removes exceptional monomials and proves a lower bound with
 a small loss, simultaneously for all powers. Witt translation and
 small-weight derivatives introduce further controlled losses. A zero
 estimate bounds how many targets lack a nonzero such derivative.
-Proposition~3.1 gives a scalar polynomial $f_*$ nonzero at each
+The manuscript's Proposition~3.1 gives a scalar polynomial $f_*$ nonzero at each
 remaining target, with the required divisibility of the translated
-coefficients.
+coefficients
 \abcsrc{Proposition~3.1, Lemma~3.2, \S\S3.2--3.4}{pp.~12, 14--17}.
 
-\Manuscript Substituting digit polynomials would multiply the Witt
+Substituting digit polynomials would multiply the Witt
 degree bound by a factor growing with $k$. The energy bound instead
 controls the positive-slot degree independently of $k$. Split each
 large base exponent into a remainder less than $P$ and a multiple of
@@ -109,36 +110,37 @@ $J_0=\lfloor\rho T\rfloor$, a term using more than $2J_0$ factors of
 this difference vanishes. The remaining large powers go into the
 ordinary Taylor coefficients defining the probes. The resulting Witt
 degree bound $C_*TP$ and jet proportion $\rho$ are fixed before $k$
-is chosen.
+is chosen
 \abcsrc{Theorem~2.1(iii), \S\S4.5--4.6}{pp.~10, 21--22}.
 
-\Manuscript The scalar nonvanishing gives a common product jet
+The scalar nonvanishing gives a common product jet
 $\Omega_{i_*}$ with nonzero constant term at the target. In the
 truncated jet ring every jet with zero constant term is nilpotent, so
 $\Omega_{i_*}$ is a unit. In Lemma~4.2 the row indexed by the ordinary
 jet monomial $u^J$ uses the quotient $u^J/\Omega_{i_*}$. Its pairing
 against the probe gives $[u^K]u^J$ at the target, yielding
 $G S_{i_*,1}=I_d$ on the Witt jet. At each other label the same pairing
-uses the common jet there, so all alternatives agree.
+uses the common jet there, so all alternatives agree
 \abcsrc{Lemma~4.2, \S4.5}{pp.~20--22}.
 
 \subsection{From certificates to linear maps}
 
-\Manuscript The certificate may vary with the prime and target.
+The certificate may vary with the prime and target.
 Polarization replaces the digit coordinates by $n$ channels of signed
 sums and extends the identities to directions transverse to the
 encoded input. With $T$ proportional to $nq$, a single unpolarized
 channel could use the whole degree allowance $C_*TP$, exceeding the
 jet budget $\rho TP$. The per-channel degree cap $sqP$ is built into
 a quotient of the graded dual of the polynomial ring. On that dual,
-translation equivariance becomes module linearity. Section~5.5 proves freeness through a bounded degree for
+translation equivariance becomes module linearity. The manuscript's
+Section~5.5 proves freeness through a bounded degree for
 truncated polynomial rings under several linear forms simultaneously.
 A positive Koszul Laplacian gives exactness in positive exterior degree,
 and the Hilbert-series identity yields freeness. Lifting through the
-Witt channel filtrations supplies the free summand that gives the extension.
+Witt channel filtrations supplies the free summand that gives the extension
 \abcsrc{\S5 opening, Lemmas~5.3--5.4}{pp.~22--28}.
 
-\Manuscript The integer Witt image of $t$ distinguishes $t$ from $t+p$,
+The integer Witt image of $t$ distinguishes $t$ from $t+p$,
 so it cannot be interpolated as a function of $t\bmod p$.
 The construction puts each encoded value in the centre of
 $\mathrm{UT}_{s+1}(W_s)$ and uses right cosets $gH$. Here a step-$w$
@@ -150,10 +152,10 @@ so it retains all slots. Commutators build central translations using
 elementary moves. For instance, in length two the moves in steps
 $(1,2)$ and $(2,3)$ have commutator $1+xyE_{1,3}$. This allows
 interpolation along elementary lines while retaining the higher slots
-in the displacement encoded by the full sequence of moves.
+in the displacement encoded by the full sequence of moves
 \abcsrc{\S6.1, Lemma~6.1, \S7.4}{pp.~28--29, 35}.
 
-\Manuscript A \emph{packet} consists of functionals extracting
+A \emph{packet} consists of functionals extracting
 low-order Taylor coefficients at a translated point. A known left
 translation, the mask, gives the packet centre and a common projection
 supplies coordinates. Undoing the masks in the polarized
@@ -162,10 +164,10 @@ and returns the packet coordinates and first probe's input at the
 target. The budget explains its tolerance of arbitrary factors:
 for an exceptional set $J$ of at most $\beta n$ channels, the usual
 channels use weight at most $aqP$ and the exceptional ones at most
-$L_0qP$. Thus their total is at most $(a+\beta L_0)nqP<\rho TP$.
+$L_0qP$. Thus their total is at most $(a+\beta L_0)nqP<\rho TP$
 \abcsrc{\S\S6.2--6.3, Lemma~6.3}{pp.~29--31}.
 
-\Manuscript Along an elementary line the packet vectors admit
+Along an elementary line the packet vectors admit
 interpolation by polynomials of degree $O_s(q)$ after a small
 enlargement of the packets. This bound is independent of $p$.
 Rational Hermite interpolation matrices then act on the samples and
@@ -180,12 +182,12 @@ large, then reverse the expansion. Their relative rank error
 $e^{-\kappa B}$ is small enough that the product over many erroneous
 channels absorbs the factor $N$ from summing over labels. The
 rational matrices are fixed before $p$ varies. Their heights fit
-within the allowance because the digits have small logarithmic size.
+within the allowance because the digits have small logarithmic size
 \abcsrc{Lemmas~7.2--7.3, Proposition~8.3, Lemma~12.1}{pp.~33--34, 38--40, 55--56}.
 
 \subsection{Adelic comparison and the distinguished position}
 
-\Manuscript The comparison is over a totally imaginary number field.
+The manuscript compares tensors over a totally imaginary number field.
 The functional $\mathcal H$ is additive on tensor products and
 nonincreasing under restrictions, which apply a linear map jointly
 to the legs at a single point. A nonzero matrix between two points at
@@ -204,12 +206,12 @@ Euclidean norm at infinity. For a scalar this specializes to the product
 formula. Proposition~9.3 uses the comparison to handle a decomposition
 chosen at each place. Proposition~9.4 transfers comparisons on a fixed
 finite list of global tensors to residue fields with $o(1)$ errors as the
-primes grow. The construction is attributed to companion~[34], and the
-moving-index arguments draw on companion~[36].
-\abcsrc{Theorem~9.1, Propositions~9.3--9.4, \S10}{pp.~41--46}.
-\adelicsrc{Theorem~A.1}{pp.~6--7}. \cite{openai-euclidean}
+primes grow \abcsrc{Theorem~9.1, Propositions~9.3--9.4, \S10}{pp.~41--46}.
+The manuscript attributes the construction to its companion~[34] on adelic
+comparison \adelicsrc{Theorem~A.1}{pp.~6--7}, and its moving-index
+arguments draw on companion~[36] \cite{openai-euclidean}.
 
-\Manuscript Place the transport columns and rows at $L$ and $M$, with
+Place the transport columns and rows at $L$ and $M$, with
 copies of their mask labels at $A$ and $T$ for input and decoding.
 The probe matrices have columns at $M$ and rows at $T$, where the
 decoder uses them. Stack the transported probe differences one triple
@@ -222,10 +224,10 @@ upper bound $m_*$ on tensor powers. Write $U,U'$ for the stacks
 before and after this step, and $C$ for the transported first probe
 of the chosen label. The tensor $X_m$ inserts $C$ in each of the $m$
 possible positions among $m-1$ copies of $U$, recording the position
-at $M$. Figure~\ref{fig:placement} shows the placement.
+at $M$. Figure~\ref{fig:placement} shows the placement
 \abcsrc{\S\S11.1--11.3, Lemma~11.1}{pp.~50--52}.
 
-\Manuscript At each place, split $X_m$ into two parts using the
+At each place, split $X_m$ into two parts using the
 smallest probe there and the corresponding difference. All positions
 of the difference part occur in one restriction of $(U')^{\otimes m}$,
 with value at most $m\mathcal H(U)+1$. For the smallest-probe part,
@@ -235,20 +237,20 @@ placewise comparison then gives
 $\mathcal H(X_m)\le m\mathcal H(U)+L_c$ for $1\le m\le m_*$.
 The constant $L_c$ depends on the geometry and saving parameter, and
 is independent of $n$, $B$, and $m$. Bounding the positions separately
-would add a term of order $\log m$, the size of the gain sought below.
+would add a term of order $\log m$, the size of the gain sought below
 \abcsrc{Proposition~11.2, \S1.6}{pp.~7, 52--53}.
 
-\Manuscript After reduction modulo a large prime, $A,T$ use a shared
+After reduction modulo a large prime, $A,T$ use a shared
 test position $j$, at cost $s_A\log m$ with $s_A=|AT|$.
 The ideal decoder outputs zero away from the hidden position and
 recovers the target data when the positions agree. The surviving label
 is then shared at $A,M,T$. Copying it from $A,M$ to $L$ costs at most
 $(|AL|+|LM|-|AM|)\log m+o(1)$. The direct sum on all four points
 adds $w\log m$. The placement makes the copying cost small relative to
-the excess $e\log m$, where $e=w-s_A>0$.
+the excess $e\log m$, where $e=w-s_A>0$
 \abcsrc{Corollary~10.3, \S11.1, \S12.2}{pp.~49--50, 56--57}.
 
-\Manuscript To control the transport error, view one intermediate
+To control the transport error, view one intermediate
 error tensor $E$ at the corners of a rectangle of width $\ell$ and
 height $t$. Each corner $(u,v)$ is the midpoint of $(2u,0)$ and
 $(0,2v)$. At these two flattened placements the tensors are matrices.
@@ -264,10 +266,10 @@ alphabet sizes. The small height $t$ makes this contribution affordable
 even though the bound includes all $N$ labels. At each fixed test
 position, all wrong guesses can be put in one tensor with $X_{m-1}$
 by deleting the tested slot. Including the matched position gives
-two error tensors per test, so the sum of errors has at most $2m$ pieces.
+two error tensors per test, so the sum of errors has at most $2m$ pieces
 \abcsrc{Corollary~10.3, Lemma~12.1, \S12.2}{pp.~49, 54--57}.
 
-\Manuscript For $m=m_*=\lceil\exp(100nB)\rceil$, write $Y$ for the
+The endgame compares two bounds. For $m=m_*=\lceil\exp(100nB)\rceil$, write $Y$ for the
 actual test and $Y_*$ for the ideal output. Relative to the common
 baseline $Z$ of (12.3), which includes the price of the test wire,
 the manuscript obtains
@@ -283,21 +285,21 @@ Subtract $Z$, divide by $n$, and let $p$ tend to infinity with the
 list and parameters fixed. The resulting upper bound is independent
 of $B$, whereas the lower bound is $85eB$. Choosing $B$ sufficiently
 large as in (12.6) yields the contradiction required by the finite
-obstruction.
+obstruction
 \abcsrc{\S12.2, (12.3)--(12.6)}{pp.~56--58}.
 
 \input{figures/tensor-placement}
 
 \subsection{Moving beyond the rational three-point case}
 
-\Manuscript Theorem~B fixes a degree bound $d\ge 1$, a form degree
+The manuscript then generalizes the argument. Its Theorem~B fixes a degree bound $d\ge 1$, a form degree
 $r\ge 3$ and a tolerance $\eta>0$. It applies over every number field
 $K$ of degree at most $d$, for every squarefree binary form $F$ of degree $r$
 and every $P\in\mathbb P^1(K)$ off its zero divisor. It bounds
 $(r-2-\eta)h(P)$ by the truncated prime count plus
 $C_{d,r,\eta}(1+h(F)+\delta_K)$, with $\delta_K$ the logarithmic root
 discriminant and the constant uniform in $K$ and $F$.
-Sections~14--16 factor the values of the linear forms in a splitting
+The manuscript's Sections~14--16 factor the values of the linear forms in a splitting
 field and describe the moving parameters using simple roots over
 integer coordinates. Lemma~15.2 imposes the directional degree and
 base-slot divisibility conditions in the algebra of the branches,
@@ -309,5 +311,5 @@ values and the images of the original marks, then controls contacts with
 extra points in the inverse image. The Riemann--Hurwitz formula gives
 the remaining coefficient $(2g-2+\#D)/N-\eta$ for a degree-$N$
 embedding of a curve of genus $g$ with reduced boundary $D$.
-The error constants in B and C are not asserted to be effective.
+The manuscript does not claim effective error constants in either theorem
 \abcsrc{Theorems~B--C, \S\S14--17}{pp.~2--4, 8, 60, 67, 78}.

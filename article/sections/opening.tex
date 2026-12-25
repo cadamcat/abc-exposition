@@ -1,85 +1,90 @@
 \section{How large can a sum be?}
 
-\Classical The \emph{radical} of a positive integer is the product of its
+The \emph{radical} of a positive integer is the product of its
 distinct prime factors. For example $72=2^3\cdot3^2$ has radical $6$.
 In the sum $3+125=128$, the three numbers are positive and pairwise
 coprime. The product is built from $2,3,5$, so its radical is $30$.
 The $abc$ conjecture, formulated by Masser and Oesterlé in 1985, asks
 how much larger the sum $c$ can be than the radical of the product
-when $a+b=c$ and $a,b$ share no prime factor.
-\cite[Section I.3, Conjecture 3]{oesterle}
+when $a+b=c$ and $a,b$ share no prime factor
+\cite[Section I.3, Conjecture 3]{oesterle}.
 
-\Classical The \emph{quality} $q=\log c/\log\rad(abc)$ gives a way to
+The \emph{quality} $q=\log c/\log\rad(abc)$ gives a way to
 compare different scales. The sum $3+125=128$ has quality about $1.427$.
 The celebrated example $2+109\cdot3^{10}=23^5$ has radical
 $2\cdot3\cdot109\cdot23=15042$ and quality about $1.630$.
 The conjecture allows such high qualities for individual triples.
 It says that for each fixed $\varepsilon>0$ only finitely many triples
-have quality above $1+\varepsilon$.
-\cite{waldschmidt,mathdb}
+have quality above $1+\varepsilon$
+\cite{waldschmidt,mathdb}.
 
-\Reading The manuscript is dated December 11, 2026. OpenAI released it
-with the Lean source on December 12. Independent refereeing remains
-pending. We have not yet rebuilt the Lean formalization ourselves or
-run Comparator. A later version will report our build and check.
-\cite[release history, 5--26]{openai-lean}. \abcsrc{title page}{p.~1}
+The extra power $\varepsilon$ in the conjecture is essential, because the
+exponent one fails even with a fixed multiplier. For $c=3^{2^j}$, $b=c-1$,
+$a=1$ and $j\ge 1$, repeated squaring shows $2^{j+2}\mid b$. Thus
+$\rad(b)\le b/2^{j+1}$ and $c/\rad(abc)\ge 2^{j+1}/3$, which grows without
+bound \abcsrc{\S1, introduction}{p.~1}, \cite{mathdb}.
 
-\Reading The labels identify the evidence for each claim.
-\emph{Classical} marks established background. \emph{Manuscript claim}
-attributes an assertion to a cited manuscript. \emph{Proved in the Lean
-source} points to a declaration with a proof body in the pinned source,
-on textual inspection only. \emph{Interpretation} marks our reading,
-including comparisons of statements and definitions.
-
-\Reading The exponent one itself fails even with a fixed multiplier.
-For $c=3^{2^j}$, $b=c-1$, $a=1$ and $j\ge 1$, repeated squaring
-shows $2^{j+2}\mid b$. Thus $\rad(b)\le b/2^{j+1}$ and
-$c/\rad(abc)\ge 2^{j+1}/3$, which grows without bound. The extra power
-$\varepsilon$ is essential.
-\abcsrc{\S1, introduction}{p.~1}. \cite{mathdb}
-
-\Classical The polynomial analogue due to Mason and Stothers bounds
+The polynomial analogue due to Mason and Stothers bounds
 the largest degree of nonzero, pairwise coprime polynomials
 $f,g,h\in\mathbb C[t]$ with $f+g=h$ and at least one nonconstant term
-by the number of distinct roots of $fgh$ minus one. Degree plays the role of
+by the number of distinct roots of $fgh$ minus one
+\cite{stothers,mason}. Degree plays the role of
 $\log c$, and the root count plays the role of $\log\rad(abc)$.
 The original integer problem was also motivated by Szpiro's conjecture
 on elliptic curve discriminants and conductors. Higher prime
 multiplicities enlarge the discriminant of a Frey curve, while the
-conductor counts an odd prime of multiplicative reduction only once.
+conductor counts an odd prime of multiplicative reduction only once
+\cite[Section I.3]{oesterle}.
 Elkies showed how $abc$ over number fields would imply the Mordell
-conjecture. Earlier quantitative work includes Stewart and Yu's bound
-on $\log c$ by a constant times
-$\rad(abc)^{1/3}(\log\rad(abc))^3$.
-\cite[Section I.3]{oesterle}
-\cite{stothers,mason,elkies}
-\cite[Theorem~1]{stewart-yu}
+conjecture \cite{elkies}. Earlier quantitative work includes Stewart and
+Yu's bound on $\log c$ by a constant times
+$\rad(abc)^{1/3}(\log\rad(abc))^3$ \cite[Theorem~1]{stewart-yu}.
 
-\Reading One consequence illustrates the force of a power bound.
+One consequence illustrates the force of a power bound.
 For a primitive Fermat equation $x^n+y^n=z^n$ with positive integers,
 the radical of the product divides $xyz\le z^3$. For any fixed
 $\varepsilon>0$, the $abc$ bound would give
 $z^{n-3(1+\varepsilon)}<K_\varepsilon$. Since $z\ge 2$, this alone
 excludes all sufficiently large $n$. The constant in $abc$ controls
-additive identities far beyond the examples used to state it.
-\cite{waldschmidt}
+additive identities far beyond the examples used to state it
+\cite{waldschmidt}.
 
-\Reading Mochizuki proposed a proof using inter-universal
-Teichmüller theory. Scholze and Stix dispute a step in the argument
-for Corollary~3.12 of Part~III. The December 2026 manuscript describes
-an independent approach.
-\cite[Part~III, Corollary~3.12]{mochizuki}
+The proof discussed in this article is not the first to be claimed. Mochizuki
+proposed one using inter-universal Teichmüller theory, and Scholze and Stix
+dispute a step in the argument for Corollary~3.12 of Part~III
+\cite[Part~III, Corollary~3.12]{mochizuki},
 \cite[Section~2.2]{scholze-stix}.
-\abcsrc{\S1.4}{p.~4}.
 
-\Manuscript Theorem~A gives a cutoff beyond which the multiplier
-can be taken to be one, and a finite computation of the optimal weak
-multiplier for each positive rational exponent increment.
+On December 12, 2026, OpenAI released a manuscript that claims a proof,
+together with a Lean formalization. The manuscript is dated December 11
+\cite[release history, lines 5--26]{openai-lean},
+\abcsrc{title page}{p.~1}, and it describes its approach as independent of
+inter-universal Teichmüller theory \abcsrc{\S1.4}{p.~4}.
+The manuscript also records that Alpöge had earlier announced proofs of the
+abc conjecture over number fields, obtained with Claude, and it makes no
+claim of priority \abcsrc{\S1.5}{p.~4}.
+Its Theorem~A goes beyond the conjecture. It gives a cutoff beyond which the multiplier can be taken to be one, so that
+$c\le\rad(abc)^{1+\varepsilon}$ for every larger $c$. For each positive
+rational $\varepsilon$ it also gives a finite computation of the least
+$K$ for which $c\le K\rad(abc)^{1+\varepsilon}$ always holds
 \abcsrc{Theorem~A}{p.~1}.
 
-\Reading Section~\ref{sec:statements} compares the target statements.
+No independent referee report on the manuscript is recorded in the sources
+cited here. The Lean source states the conjecture in three forms and
+contains a proof of each. We compared those statements with MathDB's
+and followed the proofs by reading the source at a fixed commit. We did not
+rebuild the Lean development or run Comparator, the tool that checks a
+solution against separately stated theorems. This article explains the
+argument and does not judge whether it is correct.
+Sections~\ref{sec:overview}--\ref{sec:effective} report what the manuscript
+and its companions assert, cited by section and page, and
+Section~\ref{sec:lean} reports what the Lean source says. The comparisons
+between them are our own reading.
+
+Section~\ref{sec:statements} compares the target statements.
 Sections~\ref{sec:overview} and~\ref{sec:ingredients} follow the direct
-proof from radical deficits to the tensor obstruction.
+proof from radical deficits to the tensor obstruction, beginning with the
+idea in plain words.
 Section~\ref{sec:effective} explains the separate effective argument
 and the finite search, and Section~\ref{sec:lean} traces the Lean
 declarations and gives reproduction instructions.
